@@ -1184,19 +1184,24 @@ def escribir_excel(tablas, matrices, salida):
 
 
 def main():
-    base = Path(__file__).resolve().parent
-    defecto = base / "futsal" if (base / "futsal").is_dir() else base
+    root = Path(__file__).resolve().parents[2]
+    ref = root / "data" / "reference"
     ap = argparse.ArgumentParser(description="Convierte actas JSON/HTML de la RFEF en una base de datos Excel/CSV")
-    ap.add_argument("--carpeta", default=str(defecto),
-                    help="carpeta con las temporadas (por defecto ./futsal si existe; si no, la carpeta del script)")
-    ap.add_argument("--salida", default=str(base / "futsal_db.xlsx"), help="archivo Excel de salida")
-    ap.add_argument("--alias", default=str(base / "alias_equipos.csv"), help="CSV de alias de equipos")
-    ap.add_argument("--alias-jugadores", default=str(base / "alias_jugadores.csv"), help="CSV de alias de jugadores")
-    ap.add_argument("--manuales", default=str(base / "partidos_manuales.json"),
-                    help="JSON con los partidos sin acta (lo genera anadir_partidos_faltantes.py)")
+    ap.add_argument("--carpeta", default=str(root / "data" / "raw" / "actas_rfef"),help="carpeta con las temporadas (por defecto ./futsal si existe; si no, la carpeta del script)")
+    ap.add_argument("--salida", default=str(root / "data" / "processed" / "futsal_db.xlsx"), help="archivo Excel de salida")
+    ap.add_argument("--alias", default=str(ref / "alias_equipos.csv"), help="CSV de alias de equipos")
+    ap.add_argument("--alias-jugadores", default=str(ref / "alias_jugadores.csv"), help="CSV de alias de jugadores")
+    ap.add_argument("--manuales", default=str(ref / "partidos_manuales.json"), help="JSON con los partidos sin acta (lo genera anadir_partidos_faltantes.py)")
     ap.add_argument("--sin-csv", action="store_true", help="no generar la carpeta de CSV")
     ap.add_argument("--completo", action="store_true", help=argparse.SUPPRESS)  # ya no hace nada (se mantiene por compatibilidad)
     args = ap.parse_args()
+
+
+    # AÑADIDO
+    salida.parent.mkdir(parents=True, exist_ok=True)
+    for ruta_ref in (args.alias, args.alias_jugadores, args.manuales):
+        Path(ruta_ref).resolve().parent.mkdir(parents=True, exist_ok=True)
+
 
     carpeta = Path(args.carpeta).resolve()
     if not carpeta.is_dir():
@@ -1257,10 +1262,14 @@ def main():
     cj, ce = tablas["control_jornadas"], tablas["control_enfrentamientos"]
     tablas = {k: v for k, v in tablas.items() if k in HOJAS_BASE}
     matrices = {}
+
+
+    salida.parent.mkdir(parents=True, exist_ok=True)
+
     escribir_excel(tablas, matrices, salida)
     if not args.sin_csv:
         dir_csv = salida.parent / (salida.stem + "_csv")
-        dir_csv.mkdir(exist_ok=True)
+        dir_csv.mkdir(parents=True, exist_ok=True)
         for nombre, df in tablas.items():
             if df is not None:
                 df.to_csv(dir_csv / f"{nombre}.csv", index=False, encoding="utf-8-sig")

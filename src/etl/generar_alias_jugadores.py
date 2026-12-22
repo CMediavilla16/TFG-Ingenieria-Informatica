@@ -81,11 +81,12 @@ def leer_plantillas(carpeta):
 
 # ----------------------------------------------------------------------------- principal
 def main():
-    base = Path(__file__).resolve().parent
+    root = Path(__file__).resolve().parents[2]  # raiz del proyecto (TFG/)
+    ref = root / "data" / "reference"
     ap = argparse.ArgumentParser(description="Enlaza jugadores de 2024-25 con los antiguos usando las plantillas")
-    ap.add_argument("--plantillas", default=str(base / "plantillas"))
-    ap.add_argument("--csv", default=str(base / "alias_jugadores.csv"))
-    ap.add_argument("--excel", default=str(base / "alias_jugadores_revision.xlsx"))
+    ap.add_argument("--plantillas", default=str(root / "data" / "raw" / "plantillas"))
+    ap.add_argument("--csv", default=str(ref / "alias_jugadores.csv"))
+    ap.add_argument("--excel", default=str(ref / "alias_jugadores_revision.xlsx"))
     a = ap.parse_args()
     ruta_csv, ruta_xl, carp = Path(a.csv), Path(a.excel), Path(a.plantillas)
     if not ruta_csv.is_file():
@@ -197,6 +198,7 @@ def main():
     from openpyxl.styles import Alignment, Font, PatternFill
     from openpyxl.utils import get_column_letter
 
+    ruta_xl.parent.mkdir(parents=True, exist_ok=True)
     with pd.ExcelWriter(ruta_xl, engine="openpyxl") as xw:
         out.to_excel(xw, sheet_name="alias_jugadores", index=False)
         ws = xw.sheets["alias_jugadores"]

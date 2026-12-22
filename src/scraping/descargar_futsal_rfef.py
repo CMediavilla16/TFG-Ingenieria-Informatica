@@ -77,9 +77,10 @@ def ir_a_jornada(page, anio, jornada, previos):
 
 
 def main():
+    root = Path(__file__).resolve().parents[2]  # raiz del proyecto (TFG/)
     ap = argparse.ArgumentParser()
     ap.add_argument("--anio", type=int, default=2025, help="año de la URL (2025 = temporada 2024-25)")
-    ap.add_argument("--salida", default="24-25")
+    ap.add_argument("--salida", default=str(root / "data" / "raw" / "respaldo_futsal_rfef" / "24-25"))
     ap.add_argument("--prueba", action="store_true", help="solo descarga la jornada 1")
     ap.add_argument("--puerto", type=int, default=9222)
     args = ap.parse_args()
