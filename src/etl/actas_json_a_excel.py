@@ -1187,7 +1187,7 @@ def main():
     root = Path(__file__).resolve().parents[2]
     ref = root / "data" / "reference"
     ap = argparse.ArgumentParser(description="Convierte actas JSON/HTML de la RFEF en una base de datos Excel/CSV")
-    ap.add_argument("--carpeta", default=str(root / "data" / "raw" / "actas_rfef"),help="carpeta con las temporadas (por defecto ./futsal si existe; si no, la carpeta del script)")
+    ap.add_argument("--carpeta", default=str(root / "data" / "raw"),help="carpeta con las temporadas (por defecto ./futsal si existe; si no, la carpeta del script)")
     ap.add_argument("--salida", default=str(root / "data" / "processed" / "futsal_db.xlsx"), help="archivo Excel de salida")
     ap.add_argument("--alias", default=str(ref / "alias_equipos.csv"), help="CSV de alias de equipos")
     ap.add_argument("--alias-jugadores", default=str(ref / "alias_jugadores.csv"), help="CSV de alias de jugadores")
@@ -1197,16 +1197,16 @@ def main():
     args = ap.parse_args()
 
 
-    # AÑADIDO
+    carpeta = Path(args.carpeta).resolve()
+    if not carpeta.is_dir():
+        sys.exit(f"No existe la carpeta de actas: {carpeta}")
+    salida = Path(args.salida).resolve()
+
     salida.parent.mkdir(parents=True, exist_ok=True)
     for ruta_ref in (args.alias, args.alias_jugadores, args.manuales):
         Path(ruta_ref).resolve().parent.mkdir(parents=True, exist_ok=True)
 
 
-    carpeta = Path(args.carpeta).resolve()
-    if not carpeta.is_dir():
-        sys.exit(f"No existe la carpeta de actas: {carpeta}")
-    salida = Path(args.salida).resolve()
     ignorar = {"partidos_manuales.json"}
     jsons = sorted(p for p in carpeta.rglob("*.json")
                    if not p.name.startswith("_") and p.name not in ignorar

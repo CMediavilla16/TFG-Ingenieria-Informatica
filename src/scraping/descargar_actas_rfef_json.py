@@ -9,7 +9,8 @@ from playwright.sync_api import sync_playwright
 # PONER EN POWERSHELL:
 # & "C:\Users\curro\AppData\Local\Programs\Opera\opera.exe" --remote-debugging-port=9222
 
-CARPETA_TEMPORADA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "24-25")
+ROOT_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+CARPETA_TEMPORADA = os.path.join(ROOT_DIR, "data", "raw", "24-25")
 GUARDAR_HTML = True   # Guarda tambien el HTML crudo de cada acta (util para afinar el parser despues)
 
 URL_INICIAL = (
