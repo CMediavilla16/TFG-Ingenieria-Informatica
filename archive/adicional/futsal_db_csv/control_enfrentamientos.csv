@@ -1,0 +1,483 @@
+﻿temporada,local,visitante,n_actas,estado
+2020-2021,Agrupacion Deportiva Sala 10,Asociacion Deportiva El Pozo,1,OK
+2020-2021,Agrupacion Deportiva Sala 10,Burela F.S.,0,FALTA
+2020-2021,Agrupacion Deportiva Sala 10,C.D. Córdoba Futsal Patrimonio A,1,OK
+2020-2021,Agrupacion Deportiva Sala 10,C.D. Dominicos,0,FALTA
+2020-2021,Agrupacion Deportiva Sala 10,C.D. Xota F.S.,0,FALTA
+2020-2021,Agrupacion Deportiva Sala 10,C.D.Universidad de Málaga,0,FALTA
+2020-2021,Agrupacion Deportiva Sala 10,C.F.S. Garcia,0,FALTA
+2020-2021,Agrupacion Deportiva Sala 10,C.F.S. Ribera de Navarra,0,FALTA
+2020-2021,Agrupacion Deportiva Sala 10,Club Fútbol Sala Ciudad del Vino,1,OK
+2020-2021,Agrupacion Deportiva Sala 10,Club Inter F.S.,0,FALTA
+2020-2021,Agrupacion Deportiva Sala 10,F.C. Barcelona,0,FALTA
+2020-2021,Agrupacion Deportiva Sala 10,F.S. Peñíscola,0,FALTA
+2020-2021,Agrupacion Deportiva Sala 10,Jaen F.S. Paraiso Interior,1,OK
+2020-2021,Agrupacion Deportiva Sala 10,Jimbee Cartagena Futbol Sala A,1,OK
+2020-2021,Agrupacion Deportiva Sala 10,O Parrulo F.S.,0,FALTA
+2020-2021,Agrupacion Deportiva Sala 10,Real Betis Balompié SAD,0,FALTA
+2020-2021,Asociacion Deportiva El Pozo,Agrupacion Deportiva Sala 10,1,OK
+2020-2021,Asociacion Deportiva El Pozo,Burela F.S.,0,FALTA
+2020-2021,Asociacion Deportiva El Pozo,C.D. Córdoba Futsal Patrimonio A,1,OK
+2020-2021,Asociacion Deportiva El Pozo,C.D. Dominicos,0,FALTA
+2020-2021,Asociacion Deportiva El Pozo,C.D. Xota F.S.,0,FALTA
+2020-2021,Asociacion Deportiva El Pozo,C.D.Universidad de Málaga,0,FALTA
+2020-2021,Asociacion Deportiva El Pozo,C.F.S. Garcia,0,FALTA
+2020-2021,Asociacion Deportiva El Pozo,C.F.S. Ribera de Navarra,0,FALTA
+2020-2021,Asociacion Deportiva El Pozo,Club Fútbol Sala Ciudad del Vino,1,OK
+2020-2021,Asociacion Deportiva El Pozo,Club Inter F.S.,0,FALTA
+2020-2021,Asociacion Deportiva El Pozo,F.C. Barcelona,0,FALTA
+2020-2021,Asociacion Deportiva El Pozo,F.S. Peñíscola,0,FALTA
+2020-2021,Asociacion Deportiva El Pozo,Jaen F.S. Paraiso Interior,1,OK
+2020-2021,Asociacion Deportiva El Pozo,Jimbee Cartagena Futbol Sala A,1,OK
+2020-2021,Asociacion Deportiva El Pozo,O Parrulo F.S.,0,FALTA
+2020-2021,Asociacion Deportiva El Pozo,Real Betis Balompié SAD,0,FALTA
+2020-2021,Burela F.S.,Agrupacion Deportiva Sala 10,0,FALTA
+2020-2021,Burela F.S.,Asociacion Deportiva El Pozo,0,FALTA
+2020-2021,Burela F.S.,C.D. Córdoba Futsal Patrimonio A,0,FALTA
+2020-2021,Burela F.S.,C.D. Dominicos,0,FALTA
+2020-2021,Burela F.S.,C.D. Xota F.S.,1,OK
+2020-2021,Burela F.S.,C.D.Universidad de Málaga,0,FALTA
+2020-2021,Burela F.S.,C.F.S. Garcia,1,OK
+2020-2021,Burela F.S.,C.F.S. Ribera de Navarra,0,FALTA
+2020-2021,Burela F.S.,Club Fútbol Sala Ciudad del Vino,0,FALTA
+2020-2021,Burela F.S.,Club Inter F.S.,1,OK
+2020-2021,Burela F.S.,F.C. Barcelona,0,FALTA
+2020-2021,Burela F.S.,F.S. Peñíscola,1,OK
+2020-2021,Burela F.S.,Jaen F.S. Paraiso Interior,0,FALTA
+2020-2021,Burela F.S.,Jimbee Cartagena Futbol Sala A,0,FALTA
+2020-2021,Burela F.S.,O Parrulo F.S.,1,OK
+2020-2021,Burela F.S.,Real Betis Balompié SAD,0,FALTA
+2020-2021,C.D. Córdoba Futsal Patrimonio A,Agrupacion Deportiva Sala 10,1,OK
+2020-2021,C.D. Córdoba Futsal Patrimonio A,Asociacion Deportiva El Pozo,1,OK
+2020-2021,C.D. Córdoba Futsal Patrimonio A,Burela F.S.,0,FALTA
+2020-2021,C.D. Córdoba Futsal Patrimonio A,C.D. Dominicos,0,FALTA
+2020-2021,C.D. Córdoba Futsal Patrimonio A,C.D. Xota F.S.,0,FALTA
+2020-2021,C.D. Córdoba Futsal Patrimonio A,C.D.Universidad de Málaga,0,FALTA
+2020-2021,C.D. Córdoba Futsal Patrimonio A,C.F.S. Garcia,0,FALTA
+2020-2021,C.D. Córdoba Futsal Patrimonio A,C.F.S. Ribera de Navarra,0,FALTA
+2020-2021,C.D. Córdoba Futsal Patrimonio A,Club Fútbol Sala Ciudad del Vino,1,OK
+2020-2021,C.D. Córdoba Futsal Patrimonio A,Club Inter F.S.,0,FALTA
+2020-2021,C.D. Córdoba Futsal Patrimonio A,F.C. Barcelona,0,FALTA
+2020-2021,C.D. Córdoba Futsal Patrimonio A,F.S. Peñíscola,0,FALTA
+2020-2021,C.D. Córdoba Futsal Patrimonio A,Jaen F.S. Paraiso Interior,1,OK
+2020-2021,C.D. Córdoba Futsal Patrimonio A,Jimbee Cartagena Futbol Sala A,1,OK
+2020-2021,C.D. Córdoba Futsal Patrimonio A,O Parrulo F.S.,0,FALTA
+2020-2021,C.D. Córdoba Futsal Patrimonio A,Real Betis Balompié SAD,0,FALTA
+2020-2021,C.D. Dominicos,Agrupacion Deportiva Sala 10,0,FALTA
+2020-2021,C.D. Dominicos,Asociacion Deportiva El Pozo,0,FALTA
+2020-2021,C.D. Dominicos,Burela F.S.,0,FALTA
+2020-2021,C.D. Dominicos,C.D. Córdoba Futsal Patrimonio A,0,FALTA
+2020-2021,C.D. Dominicos,C.D. Xota F.S.,0,FALTA
+2020-2021,C.D. Dominicos,C.D.Universidad de Málaga,1,OK
+2020-2021,C.D. Dominicos,C.F.S. Garcia,0,FALTA
+2020-2021,C.D. Dominicos,C.F.S. Ribera de Navarra,1,OK
+2020-2021,C.D. Dominicos,Club Fútbol Sala Ciudad del Vino,0,FALTA
+2020-2021,C.D. Dominicos,Club Inter F.S.,0,FALTA
+2020-2021,C.D. Dominicos,F.C. Barcelona,1,OK
+2020-2021,C.D. Dominicos,F.S. Peñíscola,0,FALTA
+2020-2021,C.D. Dominicos,Jaen F.S. Paraiso Interior,0,FALTA
+2020-2021,C.D. Dominicos,Jimbee Cartagena Futbol Sala A,0,FALTA
+2020-2021,C.D. Dominicos,O Parrulo F.S.,0,FALTA
+2020-2021,C.D. Dominicos,Real Betis Balompié SAD,1,OK
+2020-2021,C.D. Xota F.S.,Agrupacion Deportiva Sala 10,0,FALTA
+2020-2021,C.D. Xota F.S.,Asociacion Deportiva El Pozo,0,FALTA
+2020-2021,C.D. Xota F.S.,Burela F.S.,1,OK
+2020-2021,C.D. Xota F.S.,C.D. Córdoba Futsal Patrimonio A,0,FALTA
+2020-2021,C.D. Xota F.S.,C.D. Dominicos,0,FALTA
+2020-2021,C.D. Xota F.S.,C.D.Universidad de Málaga,0,FALTA
+2020-2021,C.D. Xota F.S.,C.F.S. Garcia,1,OK
+2020-2021,C.D. Xota F.S.,C.F.S. Ribera de Navarra,0,FALTA
+2020-2021,C.D. Xota F.S.,Club Fútbol Sala Ciudad del Vino,0,FALTA
+2020-2021,C.D. Xota F.S.,Club Inter F.S.,1,OK
+2020-2021,C.D. Xota F.S.,F.C. Barcelona,0,FALTA
+2020-2021,C.D. Xota F.S.,F.S. Peñíscola,1,OK
+2020-2021,C.D. Xota F.S.,Jaen F.S. Paraiso Interior,0,FALTA
+2020-2021,C.D. Xota F.S.,Jimbee Cartagena Futbol Sala A,0,FALTA
+2020-2021,C.D. Xota F.S.,O Parrulo F.S.,1,OK
+2020-2021,C.D. Xota F.S.,Real Betis Balompié SAD,0,FALTA
+2020-2021,C.D.Universidad de Málaga,Agrupacion Deportiva Sala 10,0,FALTA
+2020-2021,C.D.Universidad de Málaga,Asociacion Deportiva El Pozo,0,FALTA
+2020-2021,C.D.Universidad de Málaga,Burela F.S.,0,FALTA
+2020-2021,C.D.Universidad de Málaga,C.D. Córdoba Futsal Patrimonio A,0,FALTA
+2020-2021,C.D.Universidad de Málaga,C.D. Dominicos,1,OK
+2020-2021,C.D.Universidad de Málaga,C.D. Xota F.S.,0,FALTA
+2020-2021,C.D.Universidad de Málaga,C.F.S. Garcia,0,FALTA
+2020-2021,C.D.Universidad de Málaga,C.F.S. Ribera de Navarra,1,OK
+2020-2021,C.D.Universidad de Málaga,Club Fútbol Sala Ciudad del Vino,0,FALTA
+2020-2021,C.D.Universidad de Málaga,Club Inter F.S.,0,FALTA
+2020-2021,C.D.Universidad de Málaga,F.C. Barcelona,1,OK
+2020-2021,C.D.Universidad de Málaga,F.S. Peñíscola,0,FALTA
+2020-2021,C.D.Universidad de Málaga,Jaen F.S. Paraiso Interior,0,FALTA
+2020-2021,C.D.Universidad de Málaga,Jimbee Cartagena Futbol Sala A,0,FALTA
+2020-2021,C.D.Universidad de Málaga,O Parrulo F.S.,0,FALTA
+2020-2021,C.D.Universidad de Málaga,Real Betis Balompié SAD,1,OK
+2020-2021,C.F.S. Garcia,Agrupacion Deportiva Sala 10,0,FALTA
+2020-2021,C.F.S. Garcia,Asociacion Deportiva El Pozo,0,FALTA
+2020-2021,C.F.S. Garcia,Burela F.S.,1,OK
+2020-2021,C.F.S. Garcia,C.D. Córdoba Futsal Patrimonio A,0,FALTA
+2020-2021,C.F.S. Garcia,C.D. Dominicos,0,FALTA
+2020-2021,C.F.S. Garcia,C.D. Xota F.S.,1,OK
+2020-2021,C.F.S. Garcia,C.D.Universidad de Málaga,0,FALTA
+2020-2021,C.F.S. Garcia,C.F.S. Ribera de Navarra,0,FALTA
+2020-2021,C.F.S. Garcia,Club Fútbol Sala Ciudad del Vino,0,FALTA
+2020-2021,C.F.S. Garcia,Club Inter F.S.,1,OK
+2020-2021,C.F.S. Garcia,F.C. Barcelona,0,FALTA
+2020-2021,C.F.S. Garcia,F.S. Peñíscola,1,OK
+2020-2021,C.F.S. Garcia,Jaen F.S. Paraiso Interior,0,FALTA
+2020-2021,C.F.S. Garcia,Jimbee Cartagena Futbol Sala A,0,FALTA
+2020-2021,C.F.S. Garcia,O Parrulo F.S.,1,OK
+2020-2021,C.F.S. Garcia,Real Betis Balompié SAD,0,FALTA
+2020-2021,C.F.S. Ribera de Navarra,Agrupacion Deportiva Sala 10,0,FALTA
+2020-2021,C.F.S. Ribera de Navarra,Asociacion Deportiva El Pozo,0,FALTA
+2020-2021,C.F.S. Ribera de Navarra,Burela F.S.,0,FALTA
+2020-2021,C.F.S. Ribera de Navarra,C.D. Córdoba Futsal Patrimonio A,0,FALTA
+2020-2021,C.F.S. Ribera de Navarra,C.D. Dominicos,1,OK
+2020-2021,C.F.S. Ribera de Navarra,C.D. Xota F.S.,0,FALTA
+2020-2021,C.F.S. Ribera de Navarra,C.D.Universidad de Málaga,1,OK
+2020-2021,C.F.S. Ribera de Navarra,C.F.S. Garcia,0,FALTA
+2020-2021,C.F.S. Ribera de Navarra,Club Fútbol Sala Ciudad del Vino,0,FALTA
+2020-2021,C.F.S. Ribera de Navarra,Club Inter F.S.,0,FALTA
+2020-2021,C.F.S. Ribera de Navarra,F.C. Barcelona,1,OK
+2020-2021,C.F.S. Ribera de Navarra,F.S. Peñíscola,0,FALTA
+2020-2021,C.F.S. Ribera de Navarra,Jaen F.S. Paraiso Interior,0,FALTA
+2020-2021,C.F.S. Ribera de Navarra,Jimbee Cartagena Futbol Sala A,0,FALTA
+2020-2021,C.F.S. Ribera de Navarra,O Parrulo F.S.,0,FALTA
+2020-2021,C.F.S. Ribera de Navarra,Real Betis Balompié SAD,1,OK
+2020-2021,Club Fútbol Sala Ciudad del Vino,Agrupacion Deportiva Sala 10,1,OK
+2020-2021,Club Fútbol Sala Ciudad del Vino,Asociacion Deportiva El Pozo,1,OK
+2020-2021,Club Fútbol Sala Ciudad del Vino,Burela F.S.,0,FALTA
+2020-2021,Club Fútbol Sala Ciudad del Vino,C.D. Córdoba Futsal Patrimonio A,1,OK
+2020-2021,Club Fútbol Sala Ciudad del Vino,C.D. Dominicos,0,FALTA
+2020-2021,Club Fútbol Sala Ciudad del Vino,C.D. Xota F.S.,0,FALTA
+2020-2021,Club Fútbol Sala Ciudad del Vino,C.D.Universidad de Málaga,0,FALTA
+2020-2021,Club Fútbol Sala Ciudad del Vino,C.F.S. Garcia,0,FALTA
+2020-2021,Club Fútbol Sala Ciudad del Vino,C.F.S. Ribera de Navarra,0,FALTA
+2020-2021,Club Fútbol Sala Ciudad del Vino,Club Inter F.S.,0,FALTA
+2020-2021,Club Fútbol Sala Ciudad del Vino,F.C. Barcelona,0,FALTA
+2020-2021,Club Fútbol Sala Ciudad del Vino,F.S. Peñíscola,0,FALTA
+2020-2021,Club Fútbol Sala Ciudad del Vino,Jaen F.S. Paraiso Interior,1,OK
+2020-2021,Club Fútbol Sala Ciudad del Vino,Jimbee Cartagena Futbol Sala A,1,OK
+2020-2021,Club Fútbol Sala Ciudad del Vino,O Parrulo F.S.,0,FALTA
+2020-2021,Club Fútbol Sala Ciudad del Vino,Real Betis Balompié SAD,0,FALTA
+2020-2021,Club Inter F.S.,Agrupacion Deportiva Sala 10,0,FALTA
+2020-2021,Club Inter F.S.,Asociacion Deportiva El Pozo,0,FALTA
+2020-2021,Club Inter F.S.,Burela F.S.,1,OK
+2020-2021,Club Inter F.S.,C.D. Córdoba Futsal Patrimonio A,0,FALTA
+2020-2021,Club Inter F.S.,C.D. Dominicos,0,FALTA
+2020-2021,Club Inter F.S.,C.D. Xota F.S.,1,OK
+2020-2021,Club Inter F.S.,C.D.Universidad de Málaga,0,FALTA
+2020-2021,Club Inter F.S.,C.F.S. Garcia,1,OK
+2020-2021,Club Inter F.S.,C.F.S. Ribera de Navarra,0,FALTA
+2020-2021,Club Inter F.S.,Club Fútbol Sala Ciudad del Vino,0,FALTA
+2020-2021,Club Inter F.S.,F.C. Barcelona,0,FALTA
+2020-2021,Club Inter F.S.,F.S. Peñíscola,1,OK
+2020-2021,Club Inter F.S.,Jaen F.S. Paraiso Interior,0,FALTA
+2020-2021,Club Inter F.S.,Jimbee Cartagena Futbol Sala A,0,FALTA
+2020-2021,Club Inter F.S.,O Parrulo F.S.,1,OK
+2020-2021,Club Inter F.S.,Real Betis Balompié SAD,0,FALTA
+2020-2021,F.C. Barcelona,Agrupacion Deportiva Sala 10,0,FALTA
+2020-2021,F.C. Barcelona,Asociacion Deportiva El Pozo,0,FALTA
+2020-2021,F.C. Barcelona,Burela F.S.,0,FALTA
+2020-2021,F.C. Barcelona,C.D. Córdoba Futsal Patrimonio A,0,FALTA
+2020-2021,F.C. Barcelona,C.D. Dominicos,1,OK
+2020-2021,F.C. Barcelona,C.D. Xota F.S.,0,FALTA
+2020-2021,F.C. Barcelona,C.D.Universidad de Málaga,1,OK
+2020-2021,F.C. Barcelona,C.F.S. Garcia,0,FALTA
+2020-2021,F.C. Barcelona,C.F.S. Ribera de Navarra,1,OK
+2020-2021,F.C. Barcelona,Club Fútbol Sala Ciudad del Vino,0,FALTA
+2020-2021,F.C. Barcelona,Club Inter F.S.,0,FALTA
+2020-2021,F.C. Barcelona,F.S. Peñíscola,0,FALTA
+2020-2021,F.C. Barcelona,Jaen F.S. Paraiso Interior,0,FALTA
+2020-2021,F.C. Barcelona,Jimbee Cartagena Futbol Sala A,0,FALTA
+2020-2021,F.C. Barcelona,O Parrulo F.S.,0,FALTA
+2020-2021,F.C. Barcelona,Real Betis Balompié SAD,1,OK
+2020-2021,F.S. Peñíscola,Agrupacion Deportiva Sala 10,0,FALTA
+2020-2021,F.S. Peñíscola,Asociacion Deportiva El Pozo,0,FALTA
+2020-2021,F.S. Peñíscola,Burela F.S.,1,OK
+2020-2021,F.S. Peñíscola,C.D. Córdoba Futsal Patrimonio A,0,FALTA
+2020-2021,F.S. Peñíscola,C.D. Dominicos,0,FALTA
+2020-2021,F.S. Peñíscola,C.D. Xota F.S.,1,OK
+2020-2021,F.S. Peñíscola,C.D.Universidad de Málaga,0,FALTA
+2020-2021,F.S. Peñíscola,C.F.S. Garcia,1,OK
+2020-2021,F.S. Peñíscola,C.F.S. Ribera de Navarra,0,FALTA
+2020-2021,F.S. Peñíscola,Club Fútbol Sala Ciudad del Vino,0,FALTA
+2020-2021,F.S. Peñíscola,Club Inter F.S.,1,OK
+2020-2021,F.S. Peñíscola,F.C. Barcelona,0,FALTA
+2020-2021,F.S. Peñíscola,Jaen F.S. Paraiso Interior,0,FALTA
+2020-2021,F.S. Peñíscola,Jimbee Cartagena Futbol Sala A,0,FALTA
+2020-2021,F.S. Peñíscola,O Parrulo F.S.,1,OK
+2020-2021,F.S. Peñíscola,Real Betis Balompié SAD,0,FALTA
+2020-2021,Jaen F.S. Paraiso Interior,Agrupacion Deportiva Sala 10,1,OK
+2020-2021,Jaen F.S. Paraiso Interior,Asociacion Deportiva El Pozo,1,OK
+2020-2021,Jaen F.S. Paraiso Interior,Burela F.S.,0,FALTA
+2020-2021,Jaen F.S. Paraiso Interior,C.D. Córdoba Futsal Patrimonio A,1,OK
+2020-2021,Jaen F.S. Paraiso Interior,C.D. Dominicos,0,FALTA
+2020-2021,Jaen F.S. Paraiso Interior,C.D. Xota F.S.,0,FALTA
+2020-2021,Jaen F.S. Paraiso Interior,C.D.Universidad de Málaga,0,FALTA
+2020-2021,Jaen F.S. Paraiso Interior,C.F.S. Garcia,0,FALTA
+2020-2021,Jaen F.S. Paraiso Interior,C.F.S. Ribera de Navarra,0,FALTA
+2020-2021,Jaen F.S. Paraiso Interior,Club Fútbol Sala Ciudad del Vino,1,OK
+2020-2021,Jaen F.S. Paraiso Interior,Club Inter F.S.,0,FALTA
+2020-2021,Jaen F.S. Paraiso Interior,F.C. Barcelona,0,FALTA
+2020-2021,Jaen F.S. Paraiso Interior,F.S. Peñíscola,0,FALTA
+2020-2021,Jaen F.S. Paraiso Interior,Jimbee Cartagena Futbol Sala A,1,OK
+2020-2021,Jaen F.S. Paraiso Interior,O Parrulo F.S.,0,FALTA
+2020-2021,Jaen F.S. Paraiso Interior,Real Betis Balompié SAD,0,FALTA
+2020-2021,Jimbee Cartagena Futbol Sala A,Agrupacion Deportiva Sala 10,1,OK
+2020-2021,Jimbee Cartagena Futbol Sala A,Asociacion Deportiva El Pozo,1,OK
+2020-2021,Jimbee Cartagena Futbol Sala A,Burela F.S.,0,FALTA
+2020-2021,Jimbee Cartagena Futbol Sala A,C.D. Córdoba Futsal Patrimonio A,1,OK
+2020-2021,Jimbee Cartagena Futbol Sala A,C.D. Dominicos,0,FALTA
+2020-2021,Jimbee Cartagena Futbol Sala A,C.D. Xota F.S.,0,FALTA
+2020-2021,Jimbee Cartagena Futbol Sala A,C.D.Universidad de Málaga,0,FALTA
+2020-2021,Jimbee Cartagena Futbol Sala A,C.F.S. Garcia,0,FALTA
+2020-2021,Jimbee Cartagena Futbol Sala A,C.F.S. Ribera de Navarra,0,FALTA
+2020-2021,Jimbee Cartagena Futbol Sala A,Club Fútbol Sala Ciudad del Vino,1,OK
+2020-2021,Jimbee Cartagena Futbol Sala A,Club Inter F.S.,0,FALTA
+2020-2021,Jimbee Cartagena Futbol Sala A,F.C. Barcelona,0,FALTA
+2020-2021,Jimbee Cartagena Futbol Sala A,F.S. Peñíscola,0,FALTA
+2020-2021,Jimbee Cartagena Futbol Sala A,Jaen F.S. Paraiso Interior,1,OK
+2020-2021,Jimbee Cartagena Futbol Sala A,O Parrulo F.S.,0,FALTA
+2020-2021,Jimbee Cartagena Futbol Sala A,Real Betis Balompié SAD,0,FALTA
+2020-2021,O Parrulo F.S.,Agrupacion Deportiva Sala 10,0,FALTA
+2020-2021,O Parrulo F.S.,Asociacion Deportiva El Pozo,0,FALTA
+2020-2021,O Parrulo F.S.,Burela F.S.,1,OK
+2020-2021,O Parrulo F.S.,C.D. Córdoba Futsal Patrimonio A,0,FALTA
+2020-2021,O Parrulo F.S.,C.D. Dominicos,0,FALTA
+2020-2021,O Parrulo F.S.,C.D. Xota F.S.,1,OK
+2020-2021,O Parrulo F.S.,C.D.Universidad de Málaga,0,FALTA
+2020-2021,O Parrulo F.S.,C.F.S. Garcia,1,OK
+2020-2021,O Parrulo F.S.,C.F.S. Ribera de Navarra,0,FALTA
+2020-2021,O Parrulo F.S.,Club Fútbol Sala Ciudad del Vino,0,FALTA
+2020-2021,O Parrulo F.S.,Club Inter F.S.,1,OK
+2020-2021,O Parrulo F.S.,F.C. Barcelona,0,FALTA
+2020-2021,O Parrulo F.S.,F.S. Peñíscola,1,OK
+2020-2021,O Parrulo F.S.,Jaen F.S. Paraiso Interior,0,FALTA
+2020-2021,O Parrulo F.S.,Jimbee Cartagena Futbol Sala A,0,FALTA
+2020-2021,O Parrulo F.S.,Real Betis Balompié SAD,0,FALTA
+2020-2021,Real Betis Balompié SAD,Agrupacion Deportiva Sala 10,0,FALTA
+2020-2021,Real Betis Balompié SAD,Asociacion Deportiva El Pozo,0,FALTA
+2020-2021,Real Betis Balompié SAD,Burela F.S.,0,FALTA
+2020-2021,Real Betis Balompié SAD,C.D. Córdoba Futsal Patrimonio A,0,FALTA
+2020-2021,Real Betis Balompié SAD,C.D. Dominicos,1,OK
+2020-2021,Real Betis Balompié SAD,C.D. Xota F.S.,0,FALTA
+2020-2021,Real Betis Balompié SAD,C.D.Universidad de Málaga,1,OK
+2020-2021,Real Betis Balompié SAD,C.F.S. Garcia,0,FALTA
+2020-2021,Real Betis Balompié SAD,C.F.S. Ribera de Navarra,1,OK
+2020-2021,Real Betis Balompié SAD,Club Fútbol Sala Ciudad del Vino,0,FALTA
+2020-2021,Real Betis Balompié SAD,Club Inter F.S.,0,FALTA
+2020-2021,Real Betis Balompié SAD,F.C. Barcelona,1,OK
+2020-2021,Real Betis Balompié SAD,F.S. Peñíscola,0,FALTA
+2020-2021,Real Betis Balompié SAD,Jaen F.S. Paraiso Interior,0,FALTA
+2020-2021,Real Betis Balompié SAD,Jimbee Cartagena Futbol Sala A,0,FALTA
+2020-2021,Real Betis Balompié SAD,O Parrulo F.S.,0,FALTA
+2025-2026,Barça,CA Osasuna Magna,1,OK
+2025-2026,Barça,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,Barça,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,Barça,Family Cash Alzira F.S.,1,OK
+2025-2026,Barça,Illes Balears Palma Futsal,1,OK
+2025-2026,Barça,Industrias Santa Coloma,1,OK
+2025-2026,Barça,Jaen Paraiso Interior F.S.,1,OK
+2025-2026,Barça,Jimbee Cartagena Costa Cálida,1,OK
+2025-2026,Barça,Movistar Inter F.S.,1,OK
+2025-2026,Barça,Noia Portus Apostoli,1,OK
+2025-2026,Barça,O Parrulo Ferrol F.S.,1,OK
+2025-2026,Barça,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,Barça,Servigroup Peñiscola FS,1,OK
+2025-2026,Barça,Viña Albali Valdepeñas,1,OK
+2025-2026,CA Osasuna Magna,Barça,1,OK
+2025-2026,CA Osasuna Magna,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,CA Osasuna Magna,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,CA Osasuna Magna,Family Cash Alzira F.S.,1,OK
+2025-2026,CA Osasuna Magna,Illes Balears Palma Futsal,1,OK
+2025-2026,CA Osasuna Magna,Industrias Santa Coloma,1,OK
+2025-2026,CA Osasuna Magna,Jaen Paraiso Interior F.S.,1,OK
+2025-2026,CA Osasuna Magna,Jimbee Cartagena Costa Cálida,1,OK
+2025-2026,CA Osasuna Magna,Movistar Inter F.S.,1,OK
+2025-2026,CA Osasuna Magna,Noia Portus Apostoli,1,OK
+2025-2026,CA Osasuna Magna,O Parrulo Ferrol F.S.,1,OK
+2025-2026,CA Osasuna Magna,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,CA Osasuna Magna,Servigroup Peñiscola FS,1,OK
+2025-2026,CA Osasuna Magna,Viña Albali Valdepeñas,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,Barça,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,CA Osasuna Magna,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,Family Cash Alzira F.S.,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,Illes Balears Palma Futsal,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,Industrias Santa Coloma,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,Jaen Paraiso Interior F.S.,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,Jimbee Cartagena Costa Cálida,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,Movistar Inter F.S.,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,Noia Portus Apostoli,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,O Parrulo Ferrol F.S.,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,Servigroup Peñiscola FS,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,Viña Albali Valdepeñas,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,Barça,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,CA Osasuna Magna,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,Family Cash Alzira F.S.,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,Illes Balears Palma Futsal,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,Industrias Santa Coloma,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,Jaen Paraiso Interior F.S.,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,Jimbee Cartagena Costa Cálida,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,Movistar Inter F.S.,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,Noia Portus Apostoli,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,O Parrulo Ferrol F.S.,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,Servigroup Peñiscola FS,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,Viña Albali Valdepeñas,1,OK
+2025-2026,Family Cash Alzira F.S.,Barça,1,OK
+2025-2026,Family Cash Alzira F.S.,CA Osasuna Magna,1,OK
+2025-2026,Family Cash Alzira F.S.,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,Family Cash Alzira F.S.,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,Family Cash Alzira F.S.,Illes Balears Palma Futsal,1,OK
+2025-2026,Family Cash Alzira F.S.,Industrias Santa Coloma,1,OK
+2025-2026,Family Cash Alzira F.S.,Jaen Paraiso Interior F.S.,1,OK
+2025-2026,Family Cash Alzira F.S.,Jimbee Cartagena Costa Cálida,1,OK
+2025-2026,Family Cash Alzira F.S.,Movistar Inter F.S.,1,OK
+2025-2026,Family Cash Alzira F.S.,Noia Portus Apostoli,1,OK
+2025-2026,Family Cash Alzira F.S.,O Parrulo Ferrol F.S.,1,OK
+2025-2026,Family Cash Alzira F.S.,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,Family Cash Alzira F.S.,Servigroup Peñiscola FS,1,OK
+2025-2026,Family Cash Alzira F.S.,Viña Albali Valdepeñas,1,OK
+2025-2026,Illes Balears Palma Futsal,Barça,1,OK
+2025-2026,Illes Balears Palma Futsal,CA Osasuna Magna,1,OK
+2025-2026,Illes Balears Palma Futsal,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,Illes Balears Palma Futsal,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,Illes Balears Palma Futsal,Family Cash Alzira F.S.,1,OK
+2025-2026,Illes Balears Palma Futsal,Industrias Santa Coloma,1,OK
+2025-2026,Illes Balears Palma Futsal,Jaen Paraiso Interior F.S.,1,OK
+2025-2026,Illes Balears Palma Futsal,Jimbee Cartagena Costa Cálida,1,OK
+2025-2026,Illes Balears Palma Futsal,Movistar Inter F.S.,1,OK
+2025-2026,Illes Balears Palma Futsal,Noia Portus Apostoli,1,OK
+2025-2026,Illes Balears Palma Futsal,O Parrulo Ferrol F.S.,1,OK
+2025-2026,Illes Balears Palma Futsal,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,Illes Balears Palma Futsal,Servigroup Peñiscola FS,1,OK
+2025-2026,Illes Balears Palma Futsal,Viña Albali Valdepeñas,1,OK
+2025-2026,Industrias Santa Coloma,Barça,1,OK
+2025-2026,Industrias Santa Coloma,CA Osasuna Magna,1,OK
+2025-2026,Industrias Santa Coloma,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,Industrias Santa Coloma,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,Industrias Santa Coloma,Family Cash Alzira F.S.,1,OK
+2025-2026,Industrias Santa Coloma,Illes Balears Palma Futsal,1,OK
+2025-2026,Industrias Santa Coloma,Jaen Paraiso Interior F.S.,1,OK
+2025-2026,Industrias Santa Coloma,Jimbee Cartagena Costa Cálida,1,OK
+2025-2026,Industrias Santa Coloma,Movistar Inter F.S.,1,OK
+2025-2026,Industrias Santa Coloma,Noia Portus Apostoli,1,OK
+2025-2026,Industrias Santa Coloma,O Parrulo Ferrol F.S.,1,OK
+2025-2026,Industrias Santa Coloma,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,Industrias Santa Coloma,Servigroup Peñiscola FS,1,OK
+2025-2026,Industrias Santa Coloma,Viña Albali Valdepeñas,1,OK
+2025-2026,Jaen Paraiso Interior F.S.,Barça,1,OK
+2025-2026,Jaen Paraiso Interior F.S.,CA Osasuna Magna,1,OK
+2025-2026,Jaen Paraiso Interior F.S.,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,Jaen Paraiso Interior F.S.,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,Jaen Paraiso Interior F.S.,Family Cash Alzira F.S.,1,OK
+2025-2026,Jaen Paraiso Interior F.S.,Illes Balears Palma Futsal,1,OK
+2025-2026,Jaen Paraiso Interior F.S.,Industrias Santa Coloma,1,OK
+2025-2026,Jaen Paraiso Interior F.S.,Jimbee Cartagena Costa Cálida,1,OK
+2025-2026,Jaen Paraiso Interior F.S.,Movistar Inter F.S.,1,OK
+2025-2026,Jaen Paraiso Interior F.S.,Noia Portus Apostoli,1,OK
+2025-2026,Jaen Paraiso Interior F.S.,O Parrulo Ferrol F.S.,1,OK
+2025-2026,Jaen Paraiso Interior F.S.,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,Jaen Paraiso Interior F.S.,Servigroup Peñiscola FS,1,OK
+2025-2026,Jaen Paraiso Interior F.S.,Viña Albali Valdepeñas,1,OK
+2025-2026,Jimbee Cartagena Costa Cálida,Barça,1,OK
+2025-2026,Jimbee Cartagena Costa Cálida,CA Osasuna Magna,1,OK
+2025-2026,Jimbee Cartagena Costa Cálida,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,Jimbee Cartagena Costa Cálida,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,Jimbee Cartagena Costa Cálida,Family Cash Alzira F.S.,1,OK
+2025-2026,Jimbee Cartagena Costa Cálida,Illes Balears Palma Futsal,1,OK
+2025-2026,Jimbee Cartagena Costa Cálida,Industrias Santa Coloma,1,OK
+2025-2026,Jimbee Cartagena Costa Cálida,Jaen Paraiso Interior F.S.,1,OK
+2025-2026,Jimbee Cartagena Costa Cálida,Movistar Inter F.S.,1,OK
+2025-2026,Jimbee Cartagena Costa Cálida,Noia Portus Apostoli,1,OK
+2025-2026,Jimbee Cartagena Costa Cálida,O Parrulo Ferrol F.S.,1,OK
+2025-2026,Jimbee Cartagena Costa Cálida,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,Jimbee Cartagena Costa Cálida,Servigroup Peñiscola FS,1,OK
+2025-2026,Jimbee Cartagena Costa Cálida,Viña Albali Valdepeñas,1,OK
+2025-2026,Movistar Inter F.S.,Barça,1,OK
+2025-2026,Movistar Inter F.S.,CA Osasuna Magna,1,OK
+2025-2026,Movistar Inter F.S.,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,Movistar Inter F.S.,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,Movistar Inter F.S.,Family Cash Alzira F.S.,1,OK
+2025-2026,Movistar Inter F.S.,Illes Balears Palma Futsal,1,OK
+2025-2026,Movistar Inter F.S.,Industrias Santa Coloma,1,OK
+2025-2026,Movistar Inter F.S.,Jaen Paraiso Interior F.S.,1,OK
+2025-2026,Movistar Inter F.S.,Jimbee Cartagena Costa Cálida,1,OK
+2025-2026,Movistar Inter F.S.,Noia Portus Apostoli,1,OK
+2025-2026,Movistar Inter F.S.,O Parrulo Ferrol F.S.,1,OK
+2025-2026,Movistar Inter F.S.,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,Movistar Inter F.S.,Servigroup Peñiscola FS,1,OK
+2025-2026,Movistar Inter F.S.,Viña Albali Valdepeñas,1,OK
+2025-2026,Noia Portus Apostoli,Barça,1,OK
+2025-2026,Noia Portus Apostoli,CA Osasuna Magna,1,OK
+2025-2026,Noia Portus Apostoli,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,Noia Portus Apostoli,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,Noia Portus Apostoli,Family Cash Alzira F.S.,1,OK
+2025-2026,Noia Portus Apostoli,Illes Balears Palma Futsal,1,OK
+2025-2026,Noia Portus Apostoli,Industrias Santa Coloma,1,OK
+2025-2026,Noia Portus Apostoli,Jaen Paraiso Interior F.S.,1,OK
+2025-2026,Noia Portus Apostoli,Jimbee Cartagena Costa Cálida,1,OK
+2025-2026,Noia Portus Apostoli,Movistar Inter F.S.,1,OK
+2025-2026,Noia Portus Apostoli,O Parrulo Ferrol F.S.,1,OK
+2025-2026,Noia Portus Apostoli,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,Noia Portus Apostoli,Servigroup Peñiscola FS,1,OK
+2025-2026,Noia Portus Apostoli,Viña Albali Valdepeñas,1,OK
+2025-2026,O Parrulo Ferrol F.S.,Barça,1,OK
+2025-2026,O Parrulo Ferrol F.S.,CA Osasuna Magna,1,OK
+2025-2026,O Parrulo Ferrol F.S.,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,O Parrulo Ferrol F.S.,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,O Parrulo Ferrol F.S.,Family Cash Alzira F.S.,1,OK
+2025-2026,O Parrulo Ferrol F.S.,Illes Balears Palma Futsal,1,OK
+2025-2026,O Parrulo Ferrol F.S.,Industrias Santa Coloma,1,OK
+2025-2026,O Parrulo Ferrol F.S.,Jaen Paraiso Interior F.S.,1,OK
+2025-2026,O Parrulo Ferrol F.S.,Jimbee Cartagena Costa Cálida,1,OK
+2025-2026,O Parrulo Ferrol F.S.,Movistar Inter F.S.,1,OK
+2025-2026,O Parrulo Ferrol F.S.,Noia Portus Apostoli,1,OK
+2025-2026,O Parrulo Ferrol F.S.,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,O Parrulo Ferrol F.S.,Servigroup Peñiscola FS,1,OK
+2025-2026,O Parrulo Ferrol F.S.,Viña Albali Valdepeñas,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,Barça,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,CA Osasuna Magna,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,Family Cash Alzira F.S.,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,Illes Balears Palma Futsal,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,Industrias Santa Coloma,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,Jaen Paraiso Interior F.S.,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,Jimbee Cartagena Costa Cálida,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,Movistar Inter F.S.,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,Noia Portus Apostoli,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,O Parrulo Ferrol F.S.,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,Servigroup Peñiscola FS,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,Viña Albali Valdepeñas,1,OK
+2025-2026,Servigroup Peñiscola FS,Barça,1,OK
+2025-2026,Servigroup Peñiscola FS,CA Osasuna Magna,1,OK
+2025-2026,Servigroup Peñiscola FS,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,Servigroup Peñiscola FS,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,Servigroup Peñiscola FS,Family Cash Alzira F.S.,1,OK
+2025-2026,Servigroup Peñiscola FS,Illes Balears Palma Futsal,1,OK
+2025-2026,Servigroup Peñiscola FS,Industrias Santa Coloma,1,OK
+2025-2026,Servigroup Peñiscola FS,Jaen Paraiso Interior F.S.,1,OK
+2025-2026,Servigroup Peñiscola FS,Jimbee Cartagena Costa Cálida,1,OK
+2025-2026,Servigroup Peñiscola FS,Movistar Inter F.S.,1,OK
+2025-2026,Servigroup Peñiscola FS,Noia Portus Apostoli,1,OK
+2025-2026,Servigroup Peñiscola FS,O Parrulo Ferrol F.S.,1,OK
+2025-2026,Servigroup Peñiscola FS,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,Servigroup Peñiscola FS,Viña Albali Valdepeñas,1,OK
+2025-2026,Viña Albali Valdepeñas,Barça,1,OK
+2025-2026,Viña Albali Valdepeñas,CA Osasuna Magna,1,OK
+2025-2026,Viña Albali Valdepeñas,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,Viña Albali Valdepeñas,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,Viña Albali Valdepeñas,Family Cash Alzira F.S.,1,OK
+2025-2026,Viña Albali Valdepeñas,Illes Balears Palma Futsal,1,OK
+2025-2026,Viña Albali Valdepeñas,Industrias Santa Coloma,1,OK
+2025-2026,Viña Albali Valdepeñas,Jaen Paraiso Interior F.S.,1,OK
+2025-2026,Viña Albali Valdepeñas,Jimbee Cartagena Costa Cálida,1,OK
+2025-2026,Viña Albali Valdepeñas,Movistar Inter F.S.,1,OK
+2025-2026,Viña Albali Valdepeñas,Noia Portus Apostoli,1,OK
+2025-2026,Viña Albali Valdepeñas,O Parrulo Ferrol F.S.,1,OK
+2025-2026,Viña Albali Valdepeñas,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,Viña Albali Valdepeñas,Servigroup Peñiscola FS,1,OK

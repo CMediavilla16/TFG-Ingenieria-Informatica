@@ -1,0 +1,85 @@
+var horizontal_offset="9px" 
+var vertical_offset="0" 
+var ie=document.all
+var ns6=document.getElementById&&!document.all
+
+function getposOffset(what, offsettype){
+	var totaloffset=(offsettype=="left")? what.offsetLeft : what.offsetTop;
+	var parentEl=what.offsetParent;
+
+	while (parentEl!=null){
+		totaloffset=(offsettype=="left")? totaloffset+parentEl.offsetLeft : totaloffset+parentEl.offsetTop;
+		parentEl=parentEl.offsetParent;
+	}
+
+	return totaloffset;
+}
+
+function iecompattest(){
+	return (document.compatMode && document.compatMode!="BackCompat")? document.documentElement : document.body
+}
+
+function clearbrowseredge(obj, whichedge){
+	var edgeoffset=(whichedge=="rightedge")? parseInt(horizontal_offset)*-1 : parseInt(vertical_offset)*-1
+
+	if (whichedge=="rightedge"){
+		var windowedge=ie && !window.opera? iecompattest().scrollLeft+iecompattest().clientWidth-30 : window.pageXOffset+window.innerWidth-40
+		box.contentmeasure=box.offsetWidth
+
+		if (windowedge-box.x < box.contentmeasure)
+			edgeoffset=box.contentmeasure+obj.offsetWidth+parseInt(horizontal_offset)
+	}
+	else{
+		var windowedge=ie && !window.opera? iecompattest().scrollTop+iecompattest().clientHeight-15 : window.pageYOffset+window.innerHeight-18
+		box.contentmeasure=box.offsetHeight
+
+		if (windowedge-box.y < box.contentmeasure)
+			edgeoffset=box.contentmeasure-obj.offsetHeight
+	}
+
+	return edgeoffset
+}
+
+function showhint(menucontents, obj, tipwidth){
+	if ((ie||ns6) && document.getElementById("hintbox")){
+		box=document.getElementById("hintbox");
+		
+		
+		if(tipwidth!="undefined")
+			var ancho='width:'+tipwidth+'px';
+		else
+			var ancho='';
+		
+			
+		box.innerHTML=	"<div style='background-color:#FFFFFF;padding:5px;border:solid 1px;"+ancho+"'>" +
+					menucontents
+					"</div>";
+
+		box.style.left=box.style.top=-500
+
+		box.x=getposOffset(obj, "left")
+		box.y=getposOffset(obj, "top")
+		box.style.left=box.x-clearbrowseredge(obj, "rightedge")+obj.offsetWidth+"px"
+		box.style.top=box.y-clearbrowseredge(obj, "bottomedge")+"px"
+		box.style.visibility="visible"
+		obj.onmouseout=hidetip
+	}
+}
+
+function hidetip(e){
+	box.style.visibility="hidden"
+	box.style.left="-500px"
+}
+
+function createhintbox(){
+	var divblock=document.createElement("div")
+	divblock.setAttribute("id", "hintbox")
+	document.body.appendChild(divblock)
+}
+
+if (window.addEventListener)
+	window.addEventListener("load", createhintbox, false)
+else if (window.attachEvent)
+	window.attachEvent("onload", createhintbox)
+else if (document.getElementById)
+	window.onload=createhintbox

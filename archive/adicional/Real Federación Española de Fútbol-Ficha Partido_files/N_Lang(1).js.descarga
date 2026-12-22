@@ -1,0 +1,58 @@
+// N_FiltrarLista
+var N_FiltrarListaDual_Texto = " Buscar...";
+
+// cajas_calendario
+var day_of_week = new Array('L','M','X','J','V','S','D');
+var month_of_year = new Array('Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre');
+
+// nova
+chk_empty_txt_error = "ERROR. Los siguientes campos son obligatorios:";
+chk_integer_txt_error = "ERROR. Los siguientes campos deben ser numericos:";
+chk_float_txt_error = "ERROR. Los siguientes campos deben ser numericos con o sin una coma decimal:";
+chk_date_txt_error = "ERROR. Los siguientes campos no contienen fechas correctas (dd-mm-aaaa):";
+chk_time_txt_error = "ERROR. Los siguientes campos deben contener una hora correcta en formato 24 horas:";
+chk_email_txt_error = "ERROR. Los siguientes campos no contienen formatos de e-mail correctos:";
+chk_file_txt_error = "ERROR. Los siguientes campos no contienen nombres de fichero correctos:";
+chk_url_txt_error = "ERROR. Los siguientes campos no contienen urls correctas:";
+chk_datefromto_txt_error = "ERROR. Fecha 'desde' debe ser menor o igual a la fecha 'hasta'";
+chk_timefromto_txt_error = "ERROR. Hora 'desde' debe ser menor o igual a la hora 'hasta'";
+
+CrearCapaCarga_txt = "Adjuntando documento, espere por favor...";
+N_Cargando1 = "Realizando operación";
+N_Cargando2 = "Espere por favor";
+combo_txt = "Ver Todas";
+
+var NVALOR_DATE="dd-mm-aaaa";
+var NVALOR_TIME="hh:mm";
+//Mensajes de error para funciones de chekeo novaform
+var TXT_ERROR_REQUIERED="ERROR: El campo es obligatorio:\n";
+var TXT_ERROR_DATE="ERROR: El siguiente campo permite solo fechas en Formato dd-mm-aaaa\n";
+var TXT_ERROR_NUM="ERROR: El siguiente campo permite solo numeros\n";
+var TXT_ERROR_NUM_EXT="ERROR: El siguiente campo permite solo numeros\n";
+var TXT_ERROR_TIME="ERROR: El siguiente campo permite solo datos en formato HH:MM\n";
+var TXT_ERROR_EMAIL="ERROR: El siguiente campo no contiene formato de Email correctos:\n";
+var TXT_ERROR_FLOAT="ERROR: El siguiente campo permite solo numeros y decimales\n";
+var TXT_ERROR_ALF="ERROR: El siguiente campo permite solo letras\n";
+var TXT_ERROR_ALF_EXT="ERROR: El siguiente campo permite solo letras\n";
+var TXT_ERROR_ALFNUM="ERROR: El siguiente campo permite solo letras y numeros\n";
+var TXT_ERROR_ALFNUM_EXT="ERROR: El siguiente campo permite solo letras y numeros\n";
+var TXT_ERROR_MINCHAR="ERROR: El siguiente campo no supera el minimo de caracteres\n";
+var TXT_ERROR_MAXCHAR="ERROR: El siguiente campo supera el maximo de caracteres\n";
+var TXT_ERROR_FILEIMG="Solo se permiten archivos del siguiente tipo: ";
+var TXT_ERROR_FILEVIDEO="ERROR: El siguiente campo solo permite Videos\n";
+var TXT_ERROR_RANGE="ERROR: El siguiente campo solo permite valores entre ";
+var TXT_ERROR_RANGE_y="y";
+var TXT_ERROR_PSW="ERROR: El siguiente campo debe tener al menos una letra mayúscula y un número con una longitud entre 8 y 14 caracteres\n";
+var TXT_ERROR_FILEIMG_SIZE="El archivo supera el tamaño maximo:";
+// MEnsajes MultiUpload
+
+var MU_maxNumberOfFiles="Excedido el numero maximo de ficheros";
+var MU_acceptFileTypes="tipo de archivo no permitido";
+var MU_maxFileSize="Archivo demasiado grande";
+var MU_minFileSize="Archivo demasiado pequeño";
+var MU_error_upload_empty="Error al subir el fichero";
+
+// Mensaje inforamcion cookies
+
+var sms_cookie="Esta web utiliza cookies propias y de terceros para mejorar tu experiencia de navegación y realizar tareas de análisis. Al continuar con tu navegación entendemos que das tu consentimiento a nuestra ";
+var sms_cookie2="política de cookies";

@@ -1,0 +1,721 @@
+﻿temporada,local,visitante,n_actas,estado
+2022-2023,ATP Iluminación Tudelano Ribera Navarra FS,Barça,1,OK
+2022-2023,ATP Iluminación Tudelano Ribera Navarra FS,C.D. Dominicos,1,OK
+2022-2023,ATP Iluminación Tudelano Ribera Navarra FS,C.D. Xota F.S.,1,OK
+2022-2023,ATP Iluminación Tudelano Ribera Navarra FS,C.D.Universidad de Málaga,1,OK
+2022-2023,ATP Iluminación Tudelano Ribera Navarra FS,C.F.S. Garcia,1,OK
+2022-2023,ATP Iluminación Tudelano Ribera Navarra FS,Club Fútbol Sala Ciudad del Vino,1,OK
+2022-2023,ATP Iluminación Tudelano Ribera Navarra FS,Córdoba Patrimonio De La Humanidad,1,OK
+2022-2023,ATP Iluminación Tudelano Ribera Navarra FS,ElPozo Murcia Costa Cálida,1,OK
+2022-2023,ATP Iluminación Tudelano Ribera Navarra FS,Illes Balears Palma Futsal,1,OK
+2022-2023,ATP Iluminación Tudelano Ribera Navarra FS,Jaen F.S. Paraiso Interior,1,OK
+2022-2023,ATP Iluminación Tudelano Ribera Navarra FS,Jimbee Cartagena,1,OK
+2022-2023,ATP Iluminación Tudelano Ribera Navarra FS,Movistar Inter F.S.,1,OK
+2022-2023,ATP Iluminación Tudelano Ribera Navarra FS,Noia F.S.,1,OK
+2022-2023,ATP Iluminación Tudelano Ribera Navarra FS,Quesos El Hidalgo Manzanares F.S.,1,OK
+2022-2023,ATP Iluminación Tudelano Ribera Navarra FS,Real Betis Balompié SAD,1,OK
+2022-2023,Barça,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2022-2023,Barça,C.D. Dominicos,1,OK
+2022-2023,Barça,C.D. Xota F.S.,1,OK
+2022-2023,Barça,C.D.Universidad de Málaga,1,OK
+2022-2023,Barça,C.F.S. Garcia,1,OK
+2022-2023,Barça,Club Fútbol Sala Ciudad del Vino,1,OK
+2022-2023,Barça,Córdoba Patrimonio De La Humanidad,1,OK
+2022-2023,Barça,ElPozo Murcia Costa Cálida,1,OK
+2022-2023,Barça,Illes Balears Palma Futsal,1,OK
+2022-2023,Barça,Jaen F.S. Paraiso Interior,1,OK
+2022-2023,Barça,Jimbee Cartagena,1,OK
+2022-2023,Barça,Movistar Inter F.S.,1,OK
+2022-2023,Barça,Noia F.S.,1,OK
+2022-2023,Barça,Quesos El Hidalgo Manzanares F.S.,1,OK
+2022-2023,Barça,Real Betis Balompié SAD,1,OK
+2022-2023,C.D. Dominicos,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2022-2023,C.D. Dominicos,Barça,1,OK
+2022-2023,C.D. Dominicos,C.D. Xota F.S.,1,OK
+2022-2023,C.D. Dominicos,C.D.Universidad de Málaga,1,OK
+2022-2023,C.D. Dominicos,C.F.S. Garcia,1,OK
+2022-2023,C.D. Dominicos,Club Fútbol Sala Ciudad del Vino,1,OK
+2022-2023,C.D. Dominicos,Córdoba Patrimonio De La Humanidad,1,OK
+2022-2023,C.D. Dominicos,ElPozo Murcia Costa Cálida,1,OK
+2022-2023,C.D. Dominicos,Illes Balears Palma Futsal,1,OK
+2022-2023,C.D. Dominicos,Jaen F.S. Paraiso Interior,1,OK
+2022-2023,C.D. Dominicos,Jimbee Cartagena,1,OK
+2022-2023,C.D. Dominicos,Movistar Inter F.S.,1,OK
+2022-2023,C.D. Dominicos,Noia F.S.,1,OK
+2022-2023,C.D. Dominicos,Quesos El Hidalgo Manzanares F.S.,1,OK
+2022-2023,C.D. Dominicos,Real Betis Balompié SAD,1,OK
+2022-2023,C.D. Xota F.S.,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2022-2023,C.D. Xota F.S.,Barça,1,OK
+2022-2023,C.D. Xota F.S.,C.D. Dominicos,1,OK
+2022-2023,C.D. Xota F.S.,C.D.Universidad de Málaga,1,OK
+2022-2023,C.D. Xota F.S.,C.F.S. Garcia,1,OK
+2022-2023,C.D. Xota F.S.,Club Fútbol Sala Ciudad del Vino,1,OK
+2022-2023,C.D. Xota F.S.,Córdoba Patrimonio De La Humanidad,1,OK
+2022-2023,C.D. Xota F.S.,ElPozo Murcia Costa Cálida,1,OK
+2022-2023,C.D. Xota F.S.,Illes Balears Palma Futsal,1,OK
+2022-2023,C.D. Xota F.S.,Jaen F.S. Paraiso Interior,1,OK
+2022-2023,C.D. Xota F.S.,Jimbee Cartagena,1,OK
+2022-2023,C.D. Xota F.S.,Movistar Inter F.S.,1,OK
+2022-2023,C.D. Xota F.S.,Noia F.S.,1,OK
+2022-2023,C.D. Xota F.S.,Quesos El Hidalgo Manzanares F.S.,1,OK
+2022-2023,C.D. Xota F.S.,Real Betis Balompié SAD,1,OK
+2022-2023,C.D.Universidad de Málaga,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2022-2023,C.D.Universidad de Málaga,Barça,1,OK
+2022-2023,C.D.Universidad de Málaga,C.D. Dominicos,1,OK
+2022-2023,C.D.Universidad de Málaga,C.D. Xota F.S.,1,OK
+2022-2023,C.D.Universidad de Málaga,C.F.S. Garcia,1,OK
+2022-2023,C.D.Universidad de Málaga,Club Fútbol Sala Ciudad del Vino,1,OK
+2022-2023,C.D.Universidad de Málaga,Córdoba Patrimonio De La Humanidad,1,OK
+2022-2023,C.D.Universidad de Málaga,ElPozo Murcia Costa Cálida,1,OK
+2022-2023,C.D.Universidad de Málaga,Illes Balears Palma Futsal,1,OK
+2022-2023,C.D.Universidad de Málaga,Jaen F.S. Paraiso Interior,1,OK
+2022-2023,C.D.Universidad de Málaga,Jimbee Cartagena,0,FALTA
+2022-2023,C.D.Universidad de Málaga,Movistar Inter F.S.,1,OK
+2022-2023,C.D.Universidad de Málaga,Noia F.S.,1,OK
+2022-2023,C.D.Universidad de Málaga,Quesos El Hidalgo Manzanares F.S.,1,OK
+2022-2023,C.D.Universidad de Málaga,Real Betis Balompié SAD,1,OK
+2022-2023,C.F.S. Garcia,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2022-2023,C.F.S. Garcia,Barça,1,OK
+2022-2023,C.F.S. Garcia,C.D. Dominicos,1,OK
+2022-2023,C.F.S. Garcia,C.D. Xota F.S.,1,OK
+2022-2023,C.F.S. Garcia,C.D.Universidad de Málaga,1,OK
+2022-2023,C.F.S. Garcia,Club Fútbol Sala Ciudad del Vino,1,OK
+2022-2023,C.F.S. Garcia,Córdoba Patrimonio De La Humanidad,1,OK
+2022-2023,C.F.S. Garcia,ElPozo Murcia Costa Cálida,1,OK
+2022-2023,C.F.S. Garcia,Illes Balears Palma Futsal,1,OK
+2022-2023,C.F.S. Garcia,Jaen F.S. Paraiso Interior,1,OK
+2022-2023,C.F.S. Garcia,Jimbee Cartagena,1,OK
+2022-2023,C.F.S. Garcia,Movistar Inter F.S.,1,OK
+2022-2023,C.F.S. Garcia,Noia F.S.,1,OK
+2022-2023,C.F.S. Garcia,Quesos El Hidalgo Manzanares F.S.,1,OK
+2022-2023,C.F.S. Garcia,Real Betis Balompié SAD,1,OK
+2022-2023,Club Fútbol Sala Ciudad del Vino,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2022-2023,Club Fútbol Sala Ciudad del Vino,Barça,1,OK
+2022-2023,Club Fútbol Sala Ciudad del Vino,C.D. Dominicos,1,OK
+2022-2023,Club Fútbol Sala Ciudad del Vino,C.D. Xota F.S.,1,OK
+2022-2023,Club Fútbol Sala Ciudad del Vino,C.D.Universidad de Málaga,1,OK
+2022-2023,Club Fútbol Sala Ciudad del Vino,C.F.S. Garcia,1,OK
+2022-2023,Club Fútbol Sala Ciudad del Vino,Córdoba Patrimonio De La Humanidad,1,OK
+2022-2023,Club Fútbol Sala Ciudad del Vino,ElPozo Murcia Costa Cálida,1,OK
+2022-2023,Club Fútbol Sala Ciudad del Vino,Illes Balears Palma Futsal,1,OK
+2022-2023,Club Fútbol Sala Ciudad del Vino,Jaen F.S. Paraiso Interior,1,OK
+2022-2023,Club Fútbol Sala Ciudad del Vino,Jimbee Cartagena,1,OK
+2022-2023,Club Fútbol Sala Ciudad del Vino,Movistar Inter F.S.,1,OK
+2022-2023,Club Fútbol Sala Ciudad del Vino,Noia F.S.,1,OK
+2022-2023,Club Fútbol Sala Ciudad del Vino,Quesos El Hidalgo Manzanares F.S.,1,OK
+2022-2023,Club Fútbol Sala Ciudad del Vino,Real Betis Balompié SAD,1,OK
+2022-2023,Córdoba Patrimonio De La Humanidad,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2022-2023,Córdoba Patrimonio De La Humanidad,Barça,1,OK
+2022-2023,Córdoba Patrimonio De La Humanidad,C.D. Dominicos,1,OK
+2022-2023,Córdoba Patrimonio De La Humanidad,C.D. Xota F.S.,1,OK
+2022-2023,Córdoba Patrimonio De La Humanidad,C.D.Universidad de Málaga,1,OK
+2022-2023,Córdoba Patrimonio De La Humanidad,C.F.S. Garcia,1,OK
+2022-2023,Córdoba Patrimonio De La Humanidad,Club Fútbol Sala Ciudad del Vino,1,OK
+2022-2023,Córdoba Patrimonio De La Humanidad,ElPozo Murcia Costa Cálida,1,OK
+2022-2023,Córdoba Patrimonio De La Humanidad,Illes Balears Palma Futsal,1,OK
+2022-2023,Córdoba Patrimonio De La Humanidad,Jaen F.S. Paraiso Interior,1,OK
+2022-2023,Córdoba Patrimonio De La Humanidad,Jimbee Cartagena,1,OK
+2022-2023,Córdoba Patrimonio De La Humanidad,Movistar Inter F.S.,1,OK
+2022-2023,Córdoba Patrimonio De La Humanidad,Noia F.S.,0,FALTA
+2022-2023,Córdoba Patrimonio De La Humanidad,Quesos El Hidalgo Manzanares F.S.,1,OK
+2022-2023,Córdoba Patrimonio De La Humanidad,Real Betis Balompié SAD,1,OK
+2022-2023,ElPozo Murcia Costa Cálida,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2022-2023,ElPozo Murcia Costa Cálida,Barça,1,OK
+2022-2023,ElPozo Murcia Costa Cálida,C.D. Dominicos,1,OK
+2022-2023,ElPozo Murcia Costa Cálida,C.D. Xota F.S.,1,OK
+2022-2023,ElPozo Murcia Costa Cálida,C.D.Universidad de Málaga,1,OK
+2022-2023,ElPozo Murcia Costa Cálida,C.F.S. Garcia,1,OK
+2022-2023,ElPozo Murcia Costa Cálida,Club Fútbol Sala Ciudad del Vino,1,OK
+2022-2023,ElPozo Murcia Costa Cálida,Córdoba Patrimonio De La Humanidad,1,OK
+2022-2023,ElPozo Murcia Costa Cálida,Illes Balears Palma Futsal,1,OK
+2022-2023,ElPozo Murcia Costa Cálida,Jaen F.S. Paraiso Interior,1,OK
+2022-2023,ElPozo Murcia Costa Cálida,Jimbee Cartagena,1,OK
+2022-2023,ElPozo Murcia Costa Cálida,Movistar Inter F.S.,1,OK
+2022-2023,ElPozo Murcia Costa Cálida,Noia F.S.,1,OK
+2022-2023,ElPozo Murcia Costa Cálida,Quesos El Hidalgo Manzanares F.S.,1,OK
+2022-2023,ElPozo Murcia Costa Cálida,Real Betis Balompié SAD,1,OK
+2022-2023,Illes Balears Palma Futsal,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2022-2023,Illes Balears Palma Futsal,Barça,1,OK
+2022-2023,Illes Balears Palma Futsal,C.D. Dominicos,1,OK
+2022-2023,Illes Balears Palma Futsal,C.D. Xota F.S.,1,OK
+2022-2023,Illes Balears Palma Futsal,C.D.Universidad de Málaga,1,OK
+2022-2023,Illes Balears Palma Futsal,C.F.S. Garcia,1,OK
+2022-2023,Illes Balears Palma Futsal,Club Fútbol Sala Ciudad del Vino,1,OK
+2022-2023,Illes Balears Palma Futsal,Córdoba Patrimonio De La Humanidad,1,OK
+2022-2023,Illes Balears Palma Futsal,ElPozo Murcia Costa Cálida,1,OK
+2022-2023,Illes Balears Palma Futsal,Jaen F.S. Paraiso Interior,1,OK
+2022-2023,Illes Balears Palma Futsal,Jimbee Cartagena,1,OK
+2022-2023,Illes Balears Palma Futsal,Movistar Inter F.S.,1,OK
+2022-2023,Illes Balears Palma Futsal,Noia F.S.,1,OK
+2022-2023,Illes Balears Palma Futsal,Quesos El Hidalgo Manzanares F.S.,1,OK
+2022-2023,Illes Balears Palma Futsal,Real Betis Balompié SAD,1,OK
+2022-2023,Jaen F.S. Paraiso Interior,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2022-2023,Jaen F.S. Paraiso Interior,Barça,1,OK
+2022-2023,Jaen F.S. Paraiso Interior,C.D. Dominicos,1,OK
+2022-2023,Jaen F.S. Paraiso Interior,C.D. Xota F.S.,1,OK
+2022-2023,Jaen F.S. Paraiso Interior,C.D.Universidad de Málaga,1,OK
+2022-2023,Jaen F.S. Paraiso Interior,C.F.S. Garcia,1,OK
+2022-2023,Jaen F.S. Paraiso Interior,Club Fútbol Sala Ciudad del Vino,1,OK
+2022-2023,Jaen F.S. Paraiso Interior,Córdoba Patrimonio De La Humanidad,1,OK
+2022-2023,Jaen F.S. Paraiso Interior,ElPozo Murcia Costa Cálida,1,OK
+2022-2023,Jaen F.S. Paraiso Interior,Illes Balears Palma Futsal,1,OK
+2022-2023,Jaen F.S. Paraiso Interior,Jimbee Cartagena,1,OK
+2022-2023,Jaen F.S. Paraiso Interior,Movistar Inter F.S.,1,OK
+2022-2023,Jaen F.S. Paraiso Interior,Noia F.S.,1,OK
+2022-2023,Jaen F.S. Paraiso Interior,Quesos El Hidalgo Manzanares F.S.,1,OK
+2022-2023,Jaen F.S. Paraiso Interior,Real Betis Balompié SAD,1,OK
+2022-2023,Jimbee Cartagena,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2022-2023,Jimbee Cartagena,Barça,1,OK
+2022-2023,Jimbee Cartagena,C.D. Dominicos,1,OK
+2022-2023,Jimbee Cartagena,C.D. Xota F.S.,1,OK
+2022-2023,Jimbee Cartagena,C.D.Universidad de Málaga,1,OK
+2022-2023,Jimbee Cartagena,C.F.S. Garcia,1,OK
+2022-2023,Jimbee Cartagena,Club Fútbol Sala Ciudad del Vino,1,OK
+2022-2023,Jimbee Cartagena,Córdoba Patrimonio De La Humanidad,1,OK
+2022-2023,Jimbee Cartagena,ElPozo Murcia Costa Cálida,1,OK
+2022-2023,Jimbee Cartagena,Illes Balears Palma Futsal,1,OK
+2022-2023,Jimbee Cartagena,Jaen F.S. Paraiso Interior,1,OK
+2022-2023,Jimbee Cartagena,Movistar Inter F.S.,1,OK
+2022-2023,Jimbee Cartagena,Noia F.S.,1,OK
+2022-2023,Jimbee Cartagena,Quesos El Hidalgo Manzanares F.S.,1,OK
+2022-2023,Jimbee Cartagena,Real Betis Balompié SAD,1,OK
+2022-2023,Movistar Inter F.S.,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2022-2023,Movistar Inter F.S.,Barça,1,OK
+2022-2023,Movistar Inter F.S.,C.D. Dominicos,1,OK
+2022-2023,Movistar Inter F.S.,C.D. Xota F.S.,1,OK
+2022-2023,Movistar Inter F.S.,C.D.Universidad de Málaga,1,OK
+2022-2023,Movistar Inter F.S.,C.F.S. Garcia,1,OK
+2022-2023,Movistar Inter F.S.,Club Fútbol Sala Ciudad del Vino,1,OK
+2022-2023,Movistar Inter F.S.,Córdoba Patrimonio De La Humanidad,1,OK
+2022-2023,Movistar Inter F.S.,ElPozo Murcia Costa Cálida,1,OK
+2022-2023,Movistar Inter F.S.,Illes Balears Palma Futsal,1,OK
+2022-2023,Movistar Inter F.S.,Jaen F.S. Paraiso Interior,1,OK
+2022-2023,Movistar Inter F.S.,Jimbee Cartagena,1,OK
+2022-2023,Movistar Inter F.S.,Noia F.S.,1,OK
+2022-2023,Movistar Inter F.S.,Quesos El Hidalgo Manzanares F.S.,1,OK
+2022-2023,Movistar Inter F.S.,Real Betis Balompié SAD,1,OK
+2022-2023,Noia F.S.,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2022-2023,Noia F.S.,Barça,1,OK
+2022-2023,Noia F.S.,C.D. Dominicos,1,OK
+2022-2023,Noia F.S.,C.D. Xota F.S.,1,OK
+2022-2023,Noia F.S.,C.D.Universidad de Málaga,1,OK
+2022-2023,Noia F.S.,C.F.S. Garcia,1,OK
+2022-2023,Noia F.S.,Club Fútbol Sala Ciudad del Vino,1,OK
+2022-2023,Noia F.S.,Córdoba Patrimonio De La Humanidad,1,OK
+2022-2023,Noia F.S.,ElPozo Murcia Costa Cálida,1,OK
+2022-2023,Noia F.S.,Illes Balears Palma Futsal,1,OK
+2022-2023,Noia F.S.,Jaen F.S. Paraiso Interior,1,OK
+2022-2023,Noia F.S.,Jimbee Cartagena,1,OK
+2022-2023,Noia F.S.,Movistar Inter F.S.,1,OK
+2022-2023,Noia F.S.,Quesos El Hidalgo Manzanares F.S.,1,OK
+2022-2023,Noia F.S.,Real Betis Balompié SAD,1,OK
+2022-2023,Quesos El Hidalgo Manzanares F.S.,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2022-2023,Quesos El Hidalgo Manzanares F.S.,Barça,1,OK
+2022-2023,Quesos El Hidalgo Manzanares F.S.,C.D. Dominicos,1,OK
+2022-2023,Quesos El Hidalgo Manzanares F.S.,C.D. Xota F.S.,1,OK
+2022-2023,Quesos El Hidalgo Manzanares F.S.,C.D.Universidad de Málaga,1,OK
+2022-2023,Quesos El Hidalgo Manzanares F.S.,C.F.S. Garcia,1,OK
+2022-2023,Quesos El Hidalgo Manzanares F.S.,Club Fútbol Sala Ciudad del Vino,1,OK
+2022-2023,Quesos El Hidalgo Manzanares F.S.,Córdoba Patrimonio De La Humanidad,1,OK
+2022-2023,Quesos El Hidalgo Manzanares F.S.,ElPozo Murcia Costa Cálida,1,OK
+2022-2023,Quesos El Hidalgo Manzanares F.S.,Illes Balears Palma Futsal,1,OK
+2022-2023,Quesos El Hidalgo Manzanares F.S.,Jaen F.S. Paraiso Interior,1,OK
+2022-2023,Quesos El Hidalgo Manzanares F.S.,Jimbee Cartagena,1,OK
+2022-2023,Quesos El Hidalgo Manzanares F.S.,Movistar Inter F.S.,1,OK
+2022-2023,Quesos El Hidalgo Manzanares F.S.,Noia F.S.,1,OK
+2022-2023,Quesos El Hidalgo Manzanares F.S.,Real Betis Balompié SAD,1,OK
+2022-2023,Real Betis Balompié SAD,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2022-2023,Real Betis Balompié SAD,Barça,1,OK
+2022-2023,Real Betis Balompié SAD,C.D. Dominicos,1,OK
+2022-2023,Real Betis Balompié SAD,C.D. Xota F.S.,1,OK
+2022-2023,Real Betis Balompié SAD,C.D.Universidad de Málaga,1,OK
+2022-2023,Real Betis Balompié SAD,C.F.S. Garcia,1,OK
+2022-2023,Real Betis Balompié SAD,Club Fútbol Sala Ciudad del Vino,1,OK
+2022-2023,Real Betis Balompié SAD,Córdoba Patrimonio De La Humanidad,1,OK
+2022-2023,Real Betis Balompié SAD,ElPozo Murcia Costa Cálida,1,OK
+2022-2023,Real Betis Balompié SAD,Illes Balears Palma Futsal,1,OK
+2022-2023,Real Betis Balompié SAD,Jaen F.S. Paraiso Interior,1,OK
+2022-2023,Real Betis Balompié SAD,Jimbee Cartagena,1,OK
+2022-2023,Real Betis Balompié SAD,Movistar Inter F.S.,1,OK
+2022-2023,Real Betis Balompié SAD,Noia F.S.,1,OK
+2022-2023,Real Betis Balompié SAD,Quesos El Hidalgo Manzanares F.S.,1,OK
+2023-2024,ATP Iluminación Tudelano Ribera Navarra FS,Barça,1,OK
+2023-2024,ATP Iluminación Tudelano Ribera Navarra FS,C.A. Osasuna Magna,1,OK
+2023-2024,ATP Iluminación Tudelano Ribera Navarra FS,Córdoba Patrimonio De La Humanidad,1,OK
+2023-2024,ATP Iluminación Tudelano Ribera Navarra FS,ElPozo Murcia Costa Cálida,1,OK
+2023-2024,ATP Iluminación Tudelano Ribera Navarra FS,Family Cash Alzira F.S.,1,OK
+2023-2024,ATP Iluminación Tudelano Ribera Navarra FS,Illes Balears Palma Futsal,1,OK
+2023-2024,ATP Iluminación Tudelano Ribera Navarra FS,Industrias Santa Coloma,1,OK
+2023-2024,ATP Iluminación Tudelano Ribera Navarra FS,Jaen F.S. Paraiso Interior,1,OK
+2023-2024,ATP Iluminación Tudelano Ribera Navarra FS,Jimbee Cartagena,1,OK
+2023-2024,ATP Iluminación Tudelano Ribera Navarra FS,Movistar Inter F.S.,1,OK
+2023-2024,ATP Iluminación Tudelano Ribera Navarra FS,Noia F.S.,1,OK
+2023-2024,ATP Iluminación Tudelano Ribera Navarra FS,Quesos El Hidalgo Manzanares F.S.,1,OK
+2023-2024,ATP Iluminación Tudelano Ribera Navarra FS,Real Betis Balompié SAD,1,OK
+2023-2024,ATP Iluminación Tudelano Ribera Navarra FS,Servigroup Peñiscola FS,1,OK
+2023-2024,ATP Iluminación Tudelano Ribera Navarra FS,Viña Albali Valdepeñas,1,OK
+2023-2024,Barça,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2023-2024,Barça,C.A. Osasuna Magna,1,OK
+2023-2024,Barça,Córdoba Patrimonio De La Humanidad,1,OK
+2023-2024,Barça,ElPozo Murcia Costa Cálida,1,OK
+2023-2024,Barça,Family Cash Alzira F.S.,1,OK
+2023-2024,Barça,Illes Balears Palma Futsal,1,OK
+2023-2024,Barça,Industrias Santa Coloma,1,OK
+2023-2024,Barça,Jaen F.S. Paraiso Interior,1,OK
+2023-2024,Barça,Jimbee Cartagena,1,OK
+2023-2024,Barça,Movistar Inter F.S.,1,OK
+2023-2024,Barça,Noia F.S.,1,OK
+2023-2024,Barça,Quesos El Hidalgo Manzanares F.S.,1,OK
+2023-2024,Barça,Real Betis Balompié SAD,1,OK
+2023-2024,Barça,Servigroup Peñiscola FS,1,OK
+2023-2024,Barça,Viña Albali Valdepeñas,1,OK
+2023-2024,C.A. Osasuna Magna,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2023-2024,C.A. Osasuna Magna,Barça,1,OK
+2023-2024,C.A. Osasuna Magna,Córdoba Patrimonio De La Humanidad,1,OK
+2023-2024,C.A. Osasuna Magna,ElPozo Murcia Costa Cálida,1,OK
+2023-2024,C.A. Osasuna Magna,Family Cash Alzira F.S.,1,OK
+2023-2024,C.A. Osasuna Magna,Illes Balears Palma Futsal,1,OK
+2023-2024,C.A. Osasuna Magna,Industrias Santa Coloma,1,OK
+2023-2024,C.A. Osasuna Magna,Jaen F.S. Paraiso Interior,1,OK
+2023-2024,C.A. Osasuna Magna,Jimbee Cartagena,1,OK
+2023-2024,C.A. Osasuna Magna,Movistar Inter F.S.,1,OK
+2023-2024,C.A. Osasuna Magna,Noia F.S.,1,OK
+2023-2024,C.A. Osasuna Magna,Quesos El Hidalgo Manzanares F.S.,1,OK
+2023-2024,C.A. Osasuna Magna,Real Betis Balompié SAD,1,OK
+2023-2024,C.A. Osasuna Magna,Servigroup Peñiscola FS,1,OK
+2023-2024,C.A. Osasuna Magna,Viña Albali Valdepeñas,1,OK
+2023-2024,Córdoba Patrimonio De La Humanidad,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2023-2024,Córdoba Patrimonio De La Humanidad,Barça,1,OK
+2023-2024,Córdoba Patrimonio De La Humanidad,C.A. Osasuna Magna,1,OK
+2023-2024,Córdoba Patrimonio De La Humanidad,ElPozo Murcia Costa Cálida,1,OK
+2023-2024,Córdoba Patrimonio De La Humanidad,Family Cash Alzira F.S.,1,OK
+2023-2024,Córdoba Patrimonio De La Humanidad,Illes Balears Palma Futsal,1,OK
+2023-2024,Córdoba Patrimonio De La Humanidad,Industrias Santa Coloma,1,OK
+2023-2024,Córdoba Patrimonio De La Humanidad,Jaen F.S. Paraiso Interior,1,OK
+2023-2024,Córdoba Patrimonio De La Humanidad,Jimbee Cartagena,1,OK
+2023-2024,Córdoba Patrimonio De La Humanidad,Movistar Inter F.S.,1,OK
+2023-2024,Córdoba Patrimonio De La Humanidad,Noia F.S.,1,OK
+2023-2024,Córdoba Patrimonio De La Humanidad,Quesos El Hidalgo Manzanares F.S.,1,OK
+2023-2024,Córdoba Patrimonio De La Humanidad,Real Betis Balompié SAD,1,OK
+2023-2024,Córdoba Patrimonio De La Humanidad,Servigroup Peñiscola FS,1,OK
+2023-2024,Córdoba Patrimonio De La Humanidad,Viña Albali Valdepeñas,1,OK
+2023-2024,ElPozo Murcia Costa Cálida,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2023-2024,ElPozo Murcia Costa Cálida,Barça,1,OK
+2023-2024,ElPozo Murcia Costa Cálida,C.A. Osasuna Magna,1,OK
+2023-2024,ElPozo Murcia Costa Cálida,Córdoba Patrimonio De La Humanidad,1,OK
+2023-2024,ElPozo Murcia Costa Cálida,Family Cash Alzira F.S.,1,OK
+2023-2024,ElPozo Murcia Costa Cálida,Illes Balears Palma Futsal,1,OK
+2023-2024,ElPozo Murcia Costa Cálida,Industrias Santa Coloma,1,OK
+2023-2024,ElPozo Murcia Costa Cálida,Jaen F.S. Paraiso Interior,1,OK
+2023-2024,ElPozo Murcia Costa Cálida,Jimbee Cartagena,1,OK
+2023-2024,ElPozo Murcia Costa Cálida,Movistar Inter F.S.,1,OK
+2023-2024,ElPozo Murcia Costa Cálida,Noia F.S.,1,OK
+2023-2024,ElPozo Murcia Costa Cálida,Quesos El Hidalgo Manzanares F.S.,1,OK
+2023-2024,ElPozo Murcia Costa Cálida,Real Betis Balompié SAD,1,OK
+2023-2024,ElPozo Murcia Costa Cálida,Servigroup Peñiscola FS,1,OK
+2023-2024,ElPozo Murcia Costa Cálida,Viña Albali Valdepeñas,1,OK
+2023-2024,Family Cash Alzira F.S.,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2023-2024,Family Cash Alzira F.S.,Barça,1,OK
+2023-2024,Family Cash Alzira F.S.,C.A. Osasuna Magna,1,OK
+2023-2024,Family Cash Alzira F.S.,Córdoba Patrimonio De La Humanidad,1,OK
+2023-2024,Family Cash Alzira F.S.,ElPozo Murcia Costa Cálida,1,OK
+2023-2024,Family Cash Alzira F.S.,Illes Balears Palma Futsal,1,OK
+2023-2024,Family Cash Alzira F.S.,Industrias Santa Coloma,1,OK
+2023-2024,Family Cash Alzira F.S.,Jaen F.S. Paraiso Interior,1,OK
+2023-2024,Family Cash Alzira F.S.,Jimbee Cartagena,1,OK
+2023-2024,Family Cash Alzira F.S.,Movistar Inter F.S.,1,OK
+2023-2024,Family Cash Alzira F.S.,Noia F.S.,1,OK
+2023-2024,Family Cash Alzira F.S.,Quesos El Hidalgo Manzanares F.S.,1,OK
+2023-2024,Family Cash Alzira F.S.,Real Betis Balompié SAD,1,OK
+2023-2024,Family Cash Alzira F.S.,Servigroup Peñiscola FS,1,OK
+2023-2024,Family Cash Alzira F.S.,Viña Albali Valdepeñas,1,OK
+2023-2024,Illes Balears Palma Futsal,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2023-2024,Illes Balears Palma Futsal,Barça,1,OK
+2023-2024,Illes Balears Palma Futsal,C.A. Osasuna Magna,1,OK
+2023-2024,Illes Balears Palma Futsal,Córdoba Patrimonio De La Humanidad,1,OK
+2023-2024,Illes Balears Palma Futsal,ElPozo Murcia Costa Cálida,1,OK
+2023-2024,Illes Balears Palma Futsal,Family Cash Alzira F.S.,1,OK
+2023-2024,Illes Balears Palma Futsal,Industrias Santa Coloma,1,OK
+2023-2024,Illes Balears Palma Futsal,Jaen F.S. Paraiso Interior,1,OK
+2023-2024,Illes Balears Palma Futsal,Jimbee Cartagena,1,OK
+2023-2024,Illes Balears Palma Futsal,Movistar Inter F.S.,1,OK
+2023-2024,Illes Balears Palma Futsal,Noia F.S.,1,OK
+2023-2024,Illes Balears Palma Futsal,Quesos El Hidalgo Manzanares F.S.,1,OK
+2023-2024,Illes Balears Palma Futsal,Real Betis Balompié SAD,1,OK
+2023-2024,Illes Balears Palma Futsal,Servigroup Peñiscola FS,1,OK
+2023-2024,Illes Balears Palma Futsal,Viña Albali Valdepeñas,1,OK
+2023-2024,Industrias Santa Coloma,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2023-2024,Industrias Santa Coloma,Barça,1,OK
+2023-2024,Industrias Santa Coloma,C.A. Osasuna Magna,1,OK
+2023-2024,Industrias Santa Coloma,Córdoba Patrimonio De La Humanidad,1,OK
+2023-2024,Industrias Santa Coloma,ElPozo Murcia Costa Cálida,1,OK
+2023-2024,Industrias Santa Coloma,Family Cash Alzira F.S.,1,OK
+2023-2024,Industrias Santa Coloma,Illes Balears Palma Futsal,1,OK
+2023-2024,Industrias Santa Coloma,Jaen F.S. Paraiso Interior,1,OK
+2023-2024,Industrias Santa Coloma,Jimbee Cartagena,1,OK
+2023-2024,Industrias Santa Coloma,Movistar Inter F.S.,1,OK
+2023-2024,Industrias Santa Coloma,Noia F.S.,1,OK
+2023-2024,Industrias Santa Coloma,Quesos El Hidalgo Manzanares F.S.,1,OK
+2023-2024,Industrias Santa Coloma,Real Betis Balompié SAD,1,OK
+2023-2024,Industrias Santa Coloma,Servigroup Peñiscola FS,1,OK
+2023-2024,Industrias Santa Coloma,Viña Albali Valdepeñas,1,OK
+2023-2024,Jaen F.S. Paraiso Interior,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2023-2024,Jaen F.S. Paraiso Interior,Barça,1,OK
+2023-2024,Jaen F.S. Paraiso Interior,C.A. Osasuna Magna,1,OK
+2023-2024,Jaen F.S. Paraiso Interior,Córdoba Patrimonio De La Humanidad,1,OK
+2023-2024,Jaen F.S. Paraiso Interior,ElPozo Murcia Costa Cálida,1,OK
+2023-2024,Jaen F.S. Paraiso Interior,Family Cash Alzira F.S.,1,OK
+2023-2024,Jaen F.S. Paraiso Interior,Illes Balears Palma Futsal,1,OK
+2023-2024,Jaen F.S. Paraiso Interior,Industrias Santa Coloma,1,OK
+2023-2024,Jaen F.S. Paraiso Interior,Jimbee Cartagena,1,OK
+2023-2024,Jaen F.S. Paraiso Interior,Movistar Inter F.S.,1,OK
+2023-2024,Jaen F.S. Paraiso Interior,Noia F.S.,1,OK
+2023-2024,Jaen F.S. Paraiso Interior,Quesos El Hidalgo Manzanares F.S.,1,OK
+2023-2024,Jaen F.S. Paraiso Interior,Real Betis Balompié SAD,1,OK
+2023-2024,Jaen F.S. Paraiso Interior,Servigroup Peñiscola FS,1,OK
+2023-2024,Jaen F.S. Paraiso Interior,Viña Albali Valdepeñas,1,OK
+2023-2024,Jimbee Cartagena,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2023-2024,Jimbee Cartagena,Barça,1,OK
+2023-2024,Jimbee Cartagena,C.A. Osasuna Magna,1,OK
+2023-2024,Jimbee Cartagena,Córdoba Patrimonio De La Humanidad,1,OK
+2023-2024,Jimbee Cartagena,ElPozo Murcia Costa Cálida,1,OK
+2023-2024,Jimbee Cartagena,Family Cash Alzira F.S.,1,OK
+2023-2024,Jimbee Cartagena,Illes Balears Palma Futsal,1,OK
+2023-2024,Jimbee Cartagena,Industrias Santa Coloma,1,OK
+2023-2024,Jimbee Cartagena,Jaen F.S. Paraiso Interior,1,OK
+2023-2024,Jimbee Cartagena,Movistar Inter F.S.,1,OK
+2023-2024,Jimbee Cartagena,Noia F.S.,1,OK
+2023-2024,Jimbee Cartagena,Quesos El Hidalgo Manzanares F.S.,1,OK
+2023-2024,Jimbee Cartagena,Real Betis Balompié SAD,1,OK
+2023-2024,Jimbee Cartagena,Servigroup Peñiscola FS,1,OK
+2023-2024,Jimbee Cartagena,Viña Albali Valdepeñas,1,OK
+2023-2024,Movistar Inter F.S.,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2023-2024,Movistar Inter F.S.,Barça,1,OK
+2023-2024,Movistar Inter F.S.,C.A. Osasuna Magna,1,OK
+2023-2024,Movistar Inter F.S.,Córdoba Patrimonio De La Humanidad,1,OK
+2023-2024,Movistar Inter F.S.,ElPozo Murcia Costa Cálida,1,OK
+2023-2024,Movistar Inter F.S.,Family Cash Alzira F.S.,1,OK
+2023-2024,Movistar Inter F.S.,Illes Balears Palma Futsal,1,OK
+2023-2024,Movistar Inter F.S.,Industrias Santa Coloma,1,OK
+2023-2024,Movistar Inter F.S.,Jaen F.S. Paraiso Interior,1,OK
+2023-2024,Movistar Inter F.S.,Jimbee Cartagena,1,OK
+2023-2024,Movistar Inter F.S.,Noia F.S.,1,OK
+2023-2024,Movistar Inter F.S.,Quesos El Hidalgo Manzanares F.S.,1,OK
+2023-2024,Movistar Inter F.S.,Real Betis Balompié SAD,1,OK
+2023-2024,Movistar Inter F.S.,Servigroup Peñiscola FS,1,OK
+2023-2024,Movistar Inter F.S.,Viña Albali Valdepeñas,1,OK
+2023-2024,Noia F.S.,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2023-2024,Noia F.S.,Barça,1,OK
+2023-2024,Noia F.S.,C.A. Osasuna Magna,1,OK
+2023-2024,Noia F.S.,Córdoba Patrimonio De La Humanidad,1,OK
+2023-2024,Noia F.S.,ElPozo Murcia Costa Cálida,1,OK
+2023-2024,Noia F.S.,Family Cash Alzira F.S.,1,OK
+2023-2024,Noia F.S.,Illes Balears Palma Futsal,1,OK
+2023-2024,Noia F.S.,Industrias Santa Coloma,1,OK
+2023-2024,Noia F.S.,Jaen F.S. Paraiso Interior,1,OK
+2023-2024,Noia F.S.,Jimbee Cartagena,1,OK
+2023-2024,Noia F.S.,Movistar Inter F.S.,1,OK
+2023-2024,Noia F.S.,Quesos El Hidalgo Manzanares F.S.,1,OK
+2023-2024,Noia F.S.,Real Betis Balompié SAD,1,OK
+2023-2024,Noia F.S.,Servigroup Peñiscola FS,1,OK
+2023-2024,Noia F.S.,Viña Albali Valdepeñas,1,OK
+2023-2024,Quesos El Hidalgo Manzanares F.S.,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2023-2024,Quesos El Hidalgo Manzanares F.S.,Barça,1,OK
+2023-2024,Quesos El Hidalgo Manzanares F.S.,C.A. Osasuna Magna,1,OK
+2023-2024,Quesos El Hidalgo Manzanares F.S.,Córdoba Patrimonio De La Humanidad,1,OK
+2023-2024,Quesos El Hidalgo Manzanares F.S.,ElPozo Murcia Costa Cálida,1,OK
+2023-2024,Quesos El Hidalgo Manzanares F.S.,Family Cash Alzira F.S.,1,OK
+2023-2024,Quesos El Hidalgo Manzanares F.S.,Illes Balears Palma Futsal,1,OK
+2023-2024,Quesos El Hidalgo Manzanares F.S.,Industrias Santa Coloma,1,OK
+2023-2024,Quesos El Hidalgo Manzanares F.S.,Jaen F.S. Paraiso Interior,1,OK
+2023-2024,Quesos El Hidalgo Manzanares F.S.,Jimbee Cartagena,1,OK
+2023-2024,Quesos El Hidalgo Manzanares F.S.,Movistar Inter F.S.,1,OK
+2023-2024,Quesos El Hidalgo Manzanares F.S.,Noia F.S.,1,OK
+2023-2024,Quesos El Hidalgo Manzanares F.S.,Real Betis Balompié SAD,1,OK
+2023-2024,Quesos El Hidalgo Manzanares F.S.,Servigroup Peñiscola FS,1,OK
+2023-2024,Quesos El Hidalgo Manzanares F.S.,Viña Albali Valdepeñas,1,OK
+2023-2024,Real Betis Balompié SAD,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2023-2024,Real Betis Balompié SAD,Barça,1,OK
+2023-2024,Real Betis Balompié SAD,C.A. Osasuna Magna,1,OK
+2023-2024,Real Betis Balompié SAD,Córdoba Patrimonio De La Humanidad,1,OK
+2023-2024,Real Betis Balompié SAD,ElPozo Murcia Costa Cálida,1,OK
+2023-2024,Real Betis Balompié SAD,Family Cash Alzira F.S.,1,OK
+2023-2024,Real Betis Balompié SAD,Illes Balears Palma Futsal,1,OK
+2023-2024,Real Betis Balompié SAD,Industrias Santa Coloma,1,OK
+2023-2024,Real Betis Balompié SAD,Jaen F.S. Paraiso Interior,1,OK
+2023-2024,Real Betis Balompié SAD,Jimbee Cartagena,1,OK
+2023-2024,Real Betis Balompié SAD,Movistar Inter F.S.,1,OK
+2023-2024,Real Betis Balompié SAD,Noia F.S.,1,OK
+2023-2024,Real Betis Balompié SAD,Quesos El Hidalgo Manzanares F.S.,1,OK
+2023-2024,Real Betis Balompié SAD,Servigroup Peñiscola FS,1,OK
+2023-2024,Real Betis Balompié SAD,Viña Albali Valdepeñas,1,OK
+2023-2024,Servigroup Peñiscola FS,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2023-2024,Servigroup Peñiscola FS,Barça,1,OK
+2023-2024,Servigroup Peñiscola FS,C.A. Osasuna Magna,1,OK
+2023-2024,Servigroup Peñiscola FS,Córdoba Patrimonio De La Humanidad,1,OK
+2023-2024,Servigroup Peñiscola FS,ElPozo Murcia Costa Cálida,1,OK
+2023-2024,Servigroup Peñiscola FS,Family Cash Alzira F.S.,1,OK
+2023-2024,Servigroup Peñiscola FS,Illes Balears Palma Futsal,1,OK
+2023-2024,Servigroup Peñiscola FS,Industrias Santa Coloma,1,OK
+2023-2024,Servigroup Peñiscola FS,Jaen F.S. Paraiso Interior,1,OK
+2023-2024,Servigroup Peñiscola FS,Jimbee Cartagena,1,OK
+2023-2024,Servigroup Peñiscola FS,Movistar Inter F.S.,1,OK
+2023-2024,Servigroup Peñiscola FS,Noia F.S.,1,OK
+2023-2024,Servigroup Peñiscola FS,Quesos El Hidalgo Manzanares F.S.,1,OK
+2023-2024,Servigroup Peñiscola FS,Real Betis Balompié SAD,1,OK
+2023-2024,Servigroup Peñiscola FS,Viña Albali Valdepeñas,1,OK
+2023-2024,Viña Albali Valdepeñas,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2023-2024,Viña Albali Valdepeñas,Barça,1,OK
+2023-2024,Viña Albali Valdepeñas,C.A. Osasuna Magna,1,OK
+2023-2024,Viña Albali Valdepeñas,Córdoba Patrimonio De La Humanidad,1,OK
+2023-2024,Viña Albali Valdepeñas,ElPozo Murcia Costa Cálida,1,OK
+2023-2024,Viña Albali Valdepeñas,Family Cash Alzira F.S.,1,OK
+2023-2024,Viña Albali Valdepeñas,Illes Balears Palma Futsal,1,OK
+2023-2024,Viña Albali Valdepeñas,Industrias Santa Coloma,1,OK
+2023-2024,Viña Albali Valdepeñas,Jaen F.S. Paraiso Interior,1,OK
+2023-2024,Viña Albali Valdepeñas,Jimbee Cartagena,1,OK
+2023-2024,Viña Albali Valdepeñas,Movistar Inter F.S.,1,OK
+2023-2024,Viña Albali Valdepeñas,Noia F.S.,1,OK
+2023-2024,Viña Albali Valdepeñas,Quesos El Hidalgo Manzanares F.S.,1,OK
+2023-2024,Viña Albali Valdepeñas,Real Betis Balompié SAD,1,OK
+2023-2024,Viña Albali Valdepeñas,Servigroup Peñiscola FS,1,OK
+2025-2026,ATP Iluminación Tudelano Ribera Navarra FS,Barça,1,OK
+2025-2026,ATP Iluminación Tudelano Ribera Navarra FS,C.A. Osasuna Magna,1,OK
+2025-2026,ATP Iluminación Tudelano Ribera Navarra FS,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,ATP Iluminación Tudelano Ribera Navarra FS,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,ATP Iluminación Tudelano Ribera Navarra FS,Family Cash Alzira F.S.,1,OK
+2025-2026,ATP Iluminación Tudelano Ribera Navarra FS,Illes Balears Palma Futsal,1,OK
+2025-2026,ATP Iluminación Tudelano Ribera Navarra FS,Industrias Santa Coloma,1,OK
+2025-2026,ATP Iluminación Tudelano Ribera Navarra FS,Jaen F.S. Paraiso Interior,1,OK
+2025-2026,ATP Iluminación Tudelano Ribera Navarra FS,Jimbee Cartagena,1,OK
+2025-2026,ATP Iluminación Tudelano Ribera Navarra FS,Movistar Inter F.S.,1,OK
+2025-2026,ATP Iluminación Tudelano Ribera Navarra FS,Noia F.S.,1,OK
+2025-2026,ATP Iluminación Tudelano Ribera Navarra FS,O Parrulo Ferrol F.S.,1,OK
+2025-2026,ATP Iluminación Tudelano Ribera Navarra FS,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,ATP Iluminación Tudelano Ribera Navarra FS,Servigroup Peñiscola FS,1,OK
+2025-2026,ATP Iluminación Tudelano Ribera Navarra FS,Viña Albali Valdepeñas,1,OK
+2025-2026,Barça,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2025-2026,Barça,C.A. Osasuna Magna,1,OK
+2025-2026,Barça,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,Barça,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,Barça,Family Cash Alzira F.S.,1,OK
+2025-2026,Barça,Illes Balears Palma Futsal,1,OK
+2025-2026,Barça,Industrias Santa Coloma,1,OK
+2025-2026,Barça,Jaen F.S. Paraiso Interior,1,OK
+2025-2026,Barça,Jimbee Cartagena,1,OK
+2025-2026,Barça,Movistar Inter F.S.,1,OK
+2025-2026,Barça,Noia F.S.,1,OK
+2025-2026,Barça,O Parrulo Ferrol F.S.,1,OK
+2025-2026,Barça,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,Barça,Servigroup Peñiscola FS,1,OK
+2025-2026,Barça,Viña Albali Valdepeñas,1,OK
+2025-2026,C.A. Osasuna Magna,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2025-2026,C.A. Osasuna Magna,Barça,1,OK
+2025-2026,C.A. Osasuna Magna,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,C.A. Osasuna Magna,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,C.A. Osasuna Magna,Family Cash Alzira F.S.,1,OK
+2025-2026,C.A. Osasuna Magna,Illes Balears Palma Futsal,1,OK
+2025-2026,C.A. Osasuna Magna,Industrias Santa Coloma,1,OK
+2025-2026,C.A. Osasuna Magna,Jaen F.S. Paraiso Interior,1,OK
+2025-2026,C.A. Osasuna Magna,Jimbee Cartagena,1,OK
+2025-2026,C.A. Osasuna Magna,Movistar Inter F.S.,1,OK
+2025-2026,C.A. Osasuna Magna,Noia F.S.,1,OK
+2025-2026,C.A. Osasuna Magna,O Parrulo Ferrol F.S.,1,OK
+2025-2026,C.A. Osasuna Magna,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,C.A. Osasuna Magna,Servigroup Peñiscola FS,1,OK
+2025-2026,C.A. Osasuna Magna,Viña Albali Valdepeñas,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,Barça,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,C.A. Osasuna Magna,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,Family Cash Alzira F.S.,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,Illes Balears Palma Futsal,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,Industrias Santa Coloma,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,Jaen F.S. Paraiso Interior,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,Jimbee Cartagena,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,Movistar Inter F.S.,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,Noia F.S.,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,O Parrulo Ferrol F.S.,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,Servigroup Peñiscola FS,1,OK
+2025-2026,Córdoba Patrimonio De La Humanidad,Viña Albali Valdepeñas,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,Barça,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,C.A. Osasuna Magna,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,Family Cash Alzira F.S.,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,Illes Balears Palma Futsal,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,Industrias Santa Coloma,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,Jaen F.S. Paraiso Interior,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,Jimbee Cartagena,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,Movistar Inter F.S.,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,Noia F.S.,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,O Parrulo Ferrol F.S.,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,Servigroup Peñiscola FS,1,OK
+2025-2026,ElPozo Murcia Costa Cálida,Viña Albali Valdepeñas,1,OK
+2025-2026,Family Cash Alzira F.S.,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2025-2026,Family Cash Alzira F.S.,Barça,1,OK
+2025-2026,Family Cash Alzira F.S.,C.A. Osasuna Magna,1,OK
+2025-2026,Family Cash Alzira F.S.,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,Family Cash Alzira F.S.,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,Family Cash Alzira F.S.,Illes Balears Palma Futsal,1,OK
+2025-2026,Family Cash Alzira F.S.,Industrias Santa Coloma,1,OK
+2025-2026,Family Cash Alzira F.S.,Jaen F.S. Paraiso Interior,1,OK
+2025-2026,Family Cash Alzira F.S.,Jimbee Cartagena,1,OK
+2025-2026,Family Cash Alzira F.S.,Movistar Inter F.S.,1,OK
+2025-2026,Family Cash Alzira F.S.,Noia F.S.,1,OK
+2025-2026,Family Cash Alzira F.S.,O Parrulo Ferrol F.S.,1,OK
+2025-2026,Family Cash Alzira F.S.,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,Family Cash Alzira F.S.,Servigroup Peñiscola FS,1,OK
+2025-2026,Family Cash Alzira F.S.,Viña Albali Valdepeñas,1,OK
+2025-2026,Illes Balears Palma Futsal,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2025-2026,Illes Balears Palma Futsal,Barça,1,OK
+2025-2026,Illes Balears Palma Futsal,C.A. Osasuna Magna,1,OK
+2025-2026,Illes Balears Palma Futsal,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,Illes Balears Palma Futsal,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,Illes Balears Palma Futsal,Family Cash Alzira F.S.,1,OK
+2025-2026,Illes Balears Palma Futsal,Industrias Santa Coloma,1,OK
+2025-2026,Illes Balears Palma Futsal,Jaen F.S. Paraiso Interior,1,OK
+2025-2026,Illes Balears Palma Futsal,Jimbee Cartagena,1,OK
+2025-2026,Illes Balears Palma Futsal,Movistar Inter F.S.,1,OK
+2025-2026,Illes Balears Palma Futsal,Noia F.S.,1,OK
+2025-2026,Illes Balears Palma Futsal,O Parrulo Ferrol F.S.,1,OK
+2025-2026,Illes Balears Palma Futsal,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,Illes Balears Palma Futsal,Servigroup Peñiscola FS,1,OK
+2025-2026,Illes Balears Palma Futsal,Viña Albali Valdepeñas,1,OK
+2025-2026,Industrias Santa Coloma,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2025-2026,Industrias Santa Coloma,Barça,1,OK
+2025-2026,Industrias Santa Coloma,C.A. Osasuna Magna,1,OK
+2025-2026,Industrias Santa Coloma,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,Industrias Santa Coloma,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,Industrias Santa Coloma,Family Cash Alzira F.S.,1,OK
+2025-2026,Industrias Santa Coloma,Illes Balears Palma Futsal,1,OK
+2025-2026,Industrias Santa Coloma,Jaen F.S. Paraiso Interior,1,OK
+2025-2026,Industrias Santa Coloma,Jimbee Cartagena,1,OK
+2025-2026,Industrias Santa Coloma,Movistar Inter F.S.,1,OK
+2025-2026,Industrias Santa Coloma,Noia F.S.,1,OK
+2025-2026,Industrias Santa Coloma,O Parrulo Ferrol F.S.,1,OK
+2025-2026,Industrias Santa Coloma,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,Industrias Santa Coloma,Servigroup Peñiscola FS,1,OK
+2025-2026,Industrias Santa Coloma,Viña Albali Valdepeñas,1,OK
+2025-2026,Jaen F.S. Paraiso Interior,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2025-2026,Jaen F.S. Paraiso Interior,Barça,1,OK
+2025-2026,Jaen F.S. Paraiso Interior,C.A. Osasuna Magna,1,OK
+2025-2026,Jaen F.S. Paraiso Interior,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,Jaen F.S. Paraiso Interior,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,Jaen F.S. Paraiso Interior,Family Cash Alzira F.S.,1,OK
+2025-2026,Jaen F.S. Paraiso Interior,Illes Balears Palma Futsal,1,OK
+2025-2026,Jaen F.S. Paraiso Interior,Industrias Santa Coloma,1,OK
+2025-2026,Jaen F.S. Paraiso Interior,Jimbee Cartagena,1,OK
+2025-2026,Jaen F.S. Paraiso Interior,Movistar Inter F.S.,1,OK
+2025-2026,Jaen F.S. Paraiso Interior,Noia F.S.,1,OK
+2025-2026,Jaen F.S. Paraiso Interior,O Parrulo Ferrol F.S.,1,OK
+2025-2026,Jaen F.S. Paraiso Interior,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,Jaen F.S. Paraiso Interior,Servigroup Peñiscola FS,1,OK
+2025-2026,Jaen F.S. Paraiso Interior,Viña Albali Valdepeñas,1,OK
+2025-2026,Jimbee Cartagena,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2025-2026,Jimbee Cartagena,Barça,1,OK
+2025-2026,Jimbee Cartagena,C.A. Osasuna Magna,1,OK
+2025-2026,Jimbee Cartagena,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,Jimbee Cartagena,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,Jimbee Cartagena,Family Cash Alzira F.S.,1,OK
+2025-2026,Jimbee Cartagena,Illes Balears Palma Futsal,1,OK
+2025-2026,Jimbee Cartagena,Industrias Santa Coloma,1,OK
+2025-2026,Jimbee Cartagena,Jaen F.S. Paraiso Interior,1,OK
+2025-2026,Jimbee Cartagena,Movistar Inter F.S.,1,OK
+2025-2026,Jimbee Cartagena,Noia F.S.,1,OK
+2025-2026,Jimbee Cartagena,O Parrulo Ferrol F.S.,1,OK
+2025-2026,Jimbee Cartagena,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,Jimbee Cartagena,Servigroup Peñiscola FS,1,OK
+2025-2026,Jimbee Cartagena,Viña Albali Valdepeñas,1,OK
+2025-2026,Movistar Inter F.S.,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2025-2026,Movistar Inter F.S.,Barça,1,OK
+2025-2026,Movistar Inter F.S.,C.A. Osasuna Magna,1,OK
+2025-2026,Movistar Inter F.S.,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,Movistar Inter F.S.,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,Movistar Inter F.S.,Family Cash Alzira F.S.,1,OK
+2025-2026,Movistar Inter F.S.,Illes Balears Palma Futsal,1,OK
+2025-2026,Movistar Inter F.S.,Industrias Santa Coloma,1,OK
+2025-2026,Movistar Inter F.S.,Jaen F.S. Paraiso Interior,1,OK
+2025-2026,Movistar Inter F.S.,Jimbee Cartagena,1,OK
+2025-2026,Movistar Inter F.S.,Noia F.S.,1,OK
+2025-2026,Movistar Inter F.S.,O Parrulo Ferrol F.S.,1,OK
+2025-2026,Movistar Inter F.S.,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,Movistar Inter F.S.,Servigroup Peñiscola FS,1,OK
+2025-2026,Movistar Inter F.S.,Viña Albali Valdepeñas,1,OK
+2025-2026,Noia F.S.,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2025-2026,Noia F.S.,Barça,1,OK
+2025-2026,Noia F.S.,C.A. Osasuna Magna,1,OK
+2025-2026,Noia F.S.,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,Noia F.S.,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,Noia F.S.,Family Cash Alzira F.S.,1,OK
+2025-2026,Noia F.S.,Illes Balears Palma Futsal,1,OK
+2025-2026,Noia F.S.,Industrias Santa Coloma,1,OK
+2025-2026,Noia F.S.,Jaen F.S. Paraiso Interior,1,OK
+2025-2026,Noia F.S.,Jimbee Cartagena,1,OK
+2025-2026,Noia F.S.,Movistar Inter F.S.,1,OK
+2025-2026,Noia F.S.,O Parrulo Ferrol F.S.,1,OK
+2025-2026,Noia F.S.,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,Noia F.S.,Servigroup Peñiscola FS,1,OK
+2025-2026,Noia F.S.,Viña Albali Valdepeñas,1,OK
+2025-2026,O Parrulo Ferrol F.S.,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2025-2026,O Parrulo Ferrol F.S.,Barça,1,OK
+2025-2026,O Parrulo Ferrol F.S.,C.A. Osasuna Magna,1,OK
+2025-2026,O Parrulo Ferrol F.S.,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,O Parrulo Ferrol F.S.,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,O Parrulo Ferrol F.S.,Family Cash Alzira F.S.,1,OK
+2025-2026,O Parrulo Ferrol F.S.,Illes Balears Palma Futsal,1,OK
+2025-2026,O Parrulo Ferrol F.S.,Industrias Santa Coloma,1,OK
+2025-2026,O Parrulo Ferrol F.S.,Jaen F.S. Paraiso Interior,1,OK
+2025-2026,O Parrulo Ferrol F.S.,Jimbee Cartagena,1,OK
+2025-2026,O Parrulo Ferrol F.S.,Movistar Inter F.S.,1,OK
+2025-2026,O Parrulo Ferrol F.S.,Noia F.S.,1,OK
+2025-2026,O Parrulo Ferrol F.S.,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,O Parrulo Ferrol F.S.,Servigroup Peñiscola FS,1,OK
+2025-2026,O Parrulo Ferrol F.S.,Viña Albali Valdepeñas,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,Barça,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,C.A. Osasuna Magna,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,Family Cash Alzira F.S.,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,Illes Balears Palma Futsal,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,Industrias Santa Coloma,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,Jaen F.S. Paraiso Interior,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,Jimbee Cartagena,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,Movistar Inter F.S.,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,Noia F.S.,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,O Parrulo Ferrol F.S.,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,Servigroup Peñiscola FS,1,OK
+2025-2026,Quesos El Hidalgo Manzanares F.S.,Viña Albali Valdepeñas,1,OK
+2025-2026,Servigroup Peñiscola FS,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2025-2026,Servigroup Peñiscola FS,Barça,1,OK
+2025-2026,Servigroup Peñiscola FS,C.A. Osasuna Magna,1,OK
+2025-2026,Servigroup Peñiscola FS,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,Servigroup Peñiscola FS,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,Servigroup Peñiscola FS,Family Cash Alzira F.S.,1,OK
+2025-2026,Servigroup Peñiscola FS,Illes Balears Palma Futsal,1,OK
+2025-2026,Servigroup Peñiscola FS,Industrias Santa Coloma,1,OK
+2025-2026,Servigroup Peñiscola FS,Jaen F.S. Paraiso Interior,1,OK
+2025-2026,Servigroup Peñiscola FS,Jimbee Cartagena,1,OK
+2025-2026,Servigroup Peñiscola FS,Movistar Inter F.S.,1,OK
+2025-2026,Servigroup Peñiscola FS,Noia F.S.,1,OK
+2025-2026,Servigroup Peñiscola FS,O Parrulo Ferrol F.S.,1,OK
+2025-2026,Servigroup Peñiscola FS,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,Servigroup Peñiscola FS,Viña Albali Valdepeñas,1,OK
+2025-2026,Viña Albali Valdepeñas,ATP Iluminación Tudelano Ribera Navarra FS,1,OK
+2025-2026,Viña Albali Valdepeñas,Barça,1,OK
+2025-2026,Viña Albali Valdepeñas,C.A. Osasuna Magna,1,OK
+2025-2026,Viña Albali Valdepeñas,Córdoba Patrimonio De La Humanidad,1,OK
+2025-2026,Viña Albali Valdepeñas,ElPozo Murcia Costa Cálida,1,OK
+2025-2026,Viña Albali Valdepeñas,Family Cash Alzira F.S.,1,OK
+2025-2026,Viña Albali Valdepeñas,Illes Balears Palma Futsal,1,OK
+2025-2026,Viña Albali Valdepeñas,Industrias Santa Coloma,1,OK
+2025-2026,Viña Albali Valdepeñas,Jaen F.S. Paraiso Interior,1,OK
+2025-2026,Viña Albali Valdepeñas,Jimbee Cartagena,1,OK
+2025-2026,Viña Albali Valdepeñas,Movistar Inter F.S.,1,OK
+2025-2026,Viña Albali Valdepeñas,Noia F.S.,1,OK
+2025-2026,Viña Albali Valdepeñas,O Parrulo Ferrol F.S.,1,OK
+2025-2026,Viña Albali Valdepeñas,Quesos El Hidalgo Manzanares F.S.,1,OK
+2025-2026,Viña Albali Valdepeñas,Servigroup Peñiscola FS,1,OK

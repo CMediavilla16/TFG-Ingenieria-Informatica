@@ -1,0 +1,11 @@
+# Datos crudos (actas HTML y JSON de RFEF)
+data/raw/
+*.html
+*.pdf
+
+# Entornos y caché de Python
+__pycache__/
+*.pyc
+.venv/
+.env
+

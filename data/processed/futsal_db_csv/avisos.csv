@@ -1,0 +1,119 @@
+﻿partido_id,archivo,aviso
+2022-2023_01_Córdoba Patrimonio De La Humanidad_Noia F.S.,partidos_manuales\manual_1.json,sin acta: solo se conoce el resultado (apuntado a mano)
+2022-2023_01_Córdoba Patrimonio De La Humanidad_Noia F.S.,partidos_manuales\manual_1.json,el acta es de la temporada 2022-2023 pero esta en la carpeta partidos_manuales
+2022-2023_03_C.D.Universidad de Málaga_Jimbee Cartagena,partidos_manuales\manual_2.json,sin acta: solo se conoce el resultado (apuntado a mano)
+2022-2023_03_C.D.Universidad de Málaga_Jimbee Cartagena,partidos_manuales\manual_2.json,el acta es de la temporada 2022-2023 pero esta en la carpeta partidos_manuales
+2022-2023_24_Real Betis Futsal_Viña Albali Valdepeñas,22-23\Jornada_24\Acta_Partido_1.json,incidencias: 8 en el texto del acta pero 7 interpretadas
+2023-2024_01_Real Betis Futsal_ElPozo Murcia Costa Cálida,23-24\Jornada_1\Acta_Partido_1.json,incidencias: 7 en el texto del acta pero 6 interpretadas
+2023-2024_02_Jaen Paraiso Interior F.S._Real Betis Futsal,23-24\Jornada_2\Acta_Partido_3.json,incidencias: 15 en el texto del acta pero 14 interpretadas
+2023-2024_07_Viña Albali Valdepeñas_ElPozo Murcia Costa Cálida,23-24\Jornada_7\Acta_Partido_2.json,incidencias: 10 en el texto del acta pero 7 interpretadas
+2023-2024_07_C.A. Osasuna Magna_Illes Balears Palma Futsal,23-24\Jornada_7\Acta_Partido_5.json,incidencias: 12 en el texto del acta pero 10 interpretadas
+2023-2024_08_Jaen Paraiso Interior F.S._Viña Albali Valdepeñas,23-24\Jornada_8\Acta_Partido_7.json,incidencias: 16 en el texto del acta pero 10 interpretadas
+2023-2024_09_Noia F.S._Jaen Paraiso Interior F.S.,23-24\Jornada_9\Acta_Partido_6.json,incidencias: 16 en el texto del acta pero 15 interpretadas
+2023-2024_09_Córdoba Patrimonio De La Humanidad_Quesos El Hidalgo Manzanares F.S.,23-24\Jornada_9\Acta_Partido_8.json,incidencias: 29 en el texto del acta pero 28 interpretadas
+2023-2024_10_Real Betis Futsal_Córdoba Patrimonio De La Humanidad,23-24\Jornada_10\Acta_Partido_6.json,incidencias: 12 en el texto del acta pero 11 interpretadas
+2023-2024_18_ATP Iluminación Tudelano Ribera Navarra FS_Quesos El Hidalgo Manzanares F.S.,23-24\Jornada_18\Acta_Partido_4.json,incidencias: 12 en el texto del acta pero 11 interpretadas
+2023-2024_21_Córdoba Patrimonio De La Humanidad_Illes Balears Palma Futsal,23-24\Jornada_21\Acta_Partido_8.json,incidencias: 13 en el texto del acta pero 11 interpretadas
+2023-2024_24_Illes Balears Palma Futsal_Viña Albali Valdepeñas,23-24\Jornada_24\Acta_Partido_3.json,incidencias: 12 en el texto del acta pero 11 interpretadas
+2023-2024_28_Córdoba Patrimonio De La Humanidad_Servigroup Peñiscola FS,23-24\Jornada_28\Acta_Partido_8.json,incidencias: 5 en el texto del acta pero 4 interpretadas
+2024-2025_01_C.A. Osasuna Magna_Córdoba Patrimonio De La Humanidad,24-25\Jornada_2\Partido_2.html,'I. Cerviño' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_01_WANAPIX AD Sala 10_Movistar Inter F.S.,24-25\Jornada_2\Partido_3.html,'Cecilio' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_01_WANAPIX AD Sala 10_Movistar Inter F.S.,24-25\Jornada_2\Partido_3.html,'Drahovsky' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_01_WANAPIX AD Sala 10_Movistar Inter F.S.,24-25\Jornada_2\Partido_3.html,'Raúl Gómez' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_01_WANAPIX AD Sala 10_Movistar Inter F.S.,24-25\Jornada_2\Partido_3.html,3 titulares de Movistar Inter (se esperaban 4-5)
+2024-2025_01_Viña Albali Valdepeñas_Jimbee Cartagena,24-25\Jornada_2\Partido_5.html,doble amarilla/roja de Motta (min 28): comprobar que no sale ademas como amarilla
+2024-2025_01_Viña Albali Valdepeñas_Jimbee Cartagena,24-25\Jornada_2\Partido_5.html,'Bynho' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_01_ElPozo Murcia Costa Cálida_F.C. Barcelona,24-25\Jornada_2\Partido_8.html,'David Álvarez' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_01_ElPozo Murcia Costa Cálida_F.C. Barcelona,24-25\Jornada_2\Partido_8.html,'Marcel' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_01_ElPozo Murcia Costa Cálida_F.C. Barcelona,24-25\Jornada_2\Partido_8.html,'Ricardo' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_01_ElPozo Murcia Costa Cálida_F.C. Barcelona,24-25\Jornada_2\Partido_8.html,2 titulares de ElPozo Murcia Costa Cálida (se esperaban 4-5)
+2024-2025_02_Jimbee Cartagena_WANAPIX AD Sala 10,24-25\Jornada_3\Partido_2.html,'Tomaz' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_02_Jimbee Cartagena_WANAPIX AD Sala 10,24-25\Jornada_3\Partido_2.html,'Waltinho' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_02_Jimbee Cartagena_WANAPIX AD Sala 10,24-25\Jornada_3\Partido_2.html,2 titulares de Jimbee Cartagena Costa Cálida (se esperaban 4-5)
+2024-2025_02_Córdoba Patrimonio De La Humanidad_Industrias Santa Coloma,24-25\Jornada_3\Partido_3.html,'Murilo' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_02_Movistar Inter F.S._Burela FS,24-25\Jornada_3\Partido_4.html,'Drahovsky' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_02_Servigroup Peñiscola FS_C.A. Osasuna Magna,24-25\Jornada_3\Partido_6.html,doble amarilla/roja de Elías (min 35): comprobar que no sale ademas como amarilla
+2024-2025_03_Jimbee Cartagena_Córdoba Patrimonio De La Humanidad,24-25\Jornada_4\Partido_1.html,'Waltinho' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_03_Jimbee Cartagena_Córdoba Patrimonio De La Humanidad,24-25\Jornada_4\Partido_1.html,'Fabio' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_03_Jimbee Cartagena_Córdoba Patrimonio De La Humanidad,24-25\Jornada_4\Partido_1.html,'Gon Castejón' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_04_Movistar Inter F.S._Industrias Santa Coloma,24-25\Jornada_5\Partido_3.html,'Pablo Ordóñez' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_04_ATP Iluminación Tudelano Ribera Navarra FS_Viña Albali Valdepeñas,24-25\Jornada_5\Partido_5.html,doble amarilla/roja de Sepe (min 27): comprobar que no sale ademas como amarilla
+2024-2025_04_Córdoba Patrimonio De La Humanidad_Quesos El Hidalgo Manzanares F.S.,24-25\Jornada_5\Partido_6.html,'Mykytiuk' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_04_Jaen Paraiso Interior F.S._Illes Balears Palma Futsal,24-25\Jornada_5\Partido_8.html,doble amarilla/roja de Attos (min 30): comprobar que no sale ademas como amarilla
+2024-2025_04_Jaen Paraiso Interior F.S._Illes Balears Palma Futsal,24-25\Jornada_5\Partido_8.html,'Fabinho' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_04_Jaen Paraiso Interior F.S._Illes Balears Palma Futsal,24-25\Jornada_5\Partido_8.html,'Ernesto' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_04_Jaen Paraiso Interior F.S._Illes Balears Palma Futsal,24-25\Jornada_5\Partido_8.html,3 titulares de Illes Balears Palma Futsal (se esperaban 4-5)
+2024-2025_05_Burela FS_Illes Balears Palma Futsal,24-25\Jornada_6\Partido_1.html,'Malaguti' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_05_Noia F.S._F.C. Barcelona,24-25\Jornada_6\Partido_3.html,doble amarilla/roja de Power Raggiati (min 29): comprobar que no sale ademas como amarilla
+2024-2025_05_Industrias Santa Coloma_C.A. Osasuna Magna,24-25\Jornada_6\Partido_7.html,'Korsun' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_05_WANAPIX AD Sala 10_Servigroup Peñiscola FS,24-25\Jornada_6\Partido_8.html,doble amarilla/roja de Rivera (min 38): comprobar que no sale ademas como amarilla
+2024-2025_05_WANAPIX AD Sala 10_Servigroup Peñiscola FS,24-25\Jornada_6\Partido_8.html,doble amarilla/roja de Richi Felipe (min 32): comprobar que no sale ademas como amarilla
+2024-2025_06_ElPozo Murcia Costa Cálida_Industrias Santa Coloma,24-25\Jornada_7\Partido_2.html,marcador de la cabecera 5-3 distinto de los goles de la ficha 4-3: faltan 1 gol(es) sin jugador en la ficha
+2024-2025_06_Jaen Paraiso Interior F.S._Viña Albali Valdepeñas,24-25\Jornada_7\Partido_5.html,doble amarilla/roja de Mati Rosa (min 38): comprobar que no sale ademas como amarilla
+2024-2025_06_Jaen Paraiso Interior F.S._Viña Albali Valdepeñas,24-25\Jornada_7\Partido_5.html,doble amarilla/roja de Pol Pacheco (min 40): comprobar que no sale ademas como amarilla
+2024-2025_06_Jaen Paraiso Interior F.S._Viña Albali Valdepeñas,24-25\Jornada_7\Partido_5.html,marcador de la cabecera 9-3 distinto de los goles de la ficha 9-2: faltan 1 gol(es) sin jugador en la ficha
+2024-2025_06_Servigroup Peñiscola FS_Noia F.S.,24-25\Jornada_7\Partido_6.html,doble amarilla/roja de Agustín Plaza (min 20): comprobar que no sale ademas como amarilla
+2024-2025_07_Industrias Santa Coloma_Jaen Paraiso Interior F.S.,24-25\Jornada_8\Partido_8.html,marcador de la cabecera 3-2 distinto de los goles de la ficha 2-2: faltan 1 gol(es) sin jugador en la ficha
+2024-2025_08_Illes Balears Palma Futsal_ElPozo Murcia Costa Cálida,24-25\Jornada_9\Partido_1.html,'Ricardinho' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_08_F.C. Barcelona_Movistar Inter F.S.,24-25\Jornada_9\Partido_5.html,marcador de la cabecera 4-3 distinto de los goles de la ficha 4-2: faltan 1 gol(es) sin jugador en la ficha
+2024-2025_08_Jaen Paraiso Interior F.S._ATP Iluminación Tudelano Ribera Navarra FS,24-25\Jornada_9\Partido_7.html,doble amarilla/roja de Gabriel Vasques (min 40): comprobar que no sale ademas como amarilla
+2024-2025_09_ATP Iluminación Tudelano Ribera Navarra FS_F.C. Barcelona,24-25\Jornada_10\Partido_5.html,marcador de la cabecera 1-5 distinto de los goles de la ficha 1-4: faltan 1 gol(es) sin jugador en la ficha
+2024-2025_09_Burela FS_Quesos El Hidalgo Manzanares F.S.,24-25\Jornada_10\Partido_6.html,'Rikelme' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_09_ElPozo Murcia Costa Cálida_Jaen Paraiso Interior F.S.,24-25\Jornada_10\Partido_7.html,doble amarilla/roja de Rafa Santos (min 31): comprobar que no sale ademas como amarilla
+2024-2025_10_Quesos El Hidalgo Manzanares F.S._Industrias Santa Coloma,24-25\Jornada_11\Partido_2.html,'Nil' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_10_Quesos El Hidalgo Manzanares F.S._Industrias Santa Coloma,24-25\Jornada_11\Partido_2.html,'S. Corso' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_10_Quesos El Hidalgo Manzanares F.S._Industrias Santa Coloma,24-25\Jornada_11\Partido_2.html,3 titulares de Industrias Santa Coloma (se esperaban 4-5)
+2024-2025_10_C.A. Osasuna Magna_Jaen Paraiso Interior F.S.,24-25\Jornada_11\Partido_3.html,'Chino' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_10_WANAPIX AD Sala 10_Burela FS,24-25\Jornada_11\Partido_8.html,'Araya' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_11_Illes Balears Palma Futsal_Córdoba Patrimonio De La Humanidad,24-25\Jornada_12\Partido_2.html,doble amarilla/roja de Murilo (min 40): comprobar que no sale ademas como amarilla
+2024-2025_11_Movistar Inter F.S._Quesos El Hidalgo Manzanares F.S.,24-25\Jornada_12\Partido_4.html,doble amarilla/roja de Humberto (min 36): comprobar que no sale ademas como amarilla
+2024-2025_11_ATP Iluminación Tudelano Ribera Navarra FS_WANAPIX AD Sala 10,24-25\Jornada_12\Partido_8.html,3 titulares de WANAPIX AD Sala 10 (se esperaban 4-5)
+2024-2025_12_C.A. Osasuna Magna_F.C. Barcelona,24-25\Jornada_13\Partido_2.html,'Antonio' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_12_C.A. Osasuna Magna_F.C. Barcelona,24-25\Jornada_13\Partido_2.html,'A. Geraghty' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_12_Quesos El Hidalgo Manzanares F.S._Illes Balears Palma Futsal,24-25\Jornada_13\Partido_4.html,'Joao Victor' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_13_WANAPIX AD Sala 10_Industrias Santa Coloma,24-25\Jornada_14\Partido_3.html,'Marc Tolrà' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_13_WANAPIX AD Sala 10_Industrias Santa Coloma,24-25\Jornada_14\Partido_3.html,doble amarilla/roja de Marc Tolrà (min 38): comprobar que no sale ademas como amarilla
+2024-2025_13_WANAPIX AD Sala 10_Industrias Santa Coloma,24-25\Jornada_14\Partido_3.html,'Puchy' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_13_WANAPIX AD Sala 10_Industrias Santa Coloma,24-25\Jornada_14\Partido_3.html,'V. Ramos' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_13_WANAPIX AD Sala 10_Industrias Santa Coloma,24-25\Jornada_14\Partido_3.html,'Leandrinho' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_13_WANAPIX AD Sala 10_Industrias Santa Coloma,24-25\Jornada_14\Partido_3.html,2 titulares de Industrias Santa Coloma (se esperaban 4-5)
+2024-2025_13_Burela FS_Noia F.S.,24-25\Jornada_14\Partido_6.html,doble amarilla/roja de Araya (min 39): comprobar que no sale ademas como amarilla
+2024-2025_13_Burela FS_Noia F.S.,24-25\Jornada_14\Partido_6.html,doble amarilla/roja de Rubi (min 21): comprobar que no sale ademas como amarilla
+2024-2025_13_Burela FS_Noia F.S.,24-25\Jornada_14\Partido_6.html,doble amarilla/roja de Douglas Silva (min 39): comprobar que no sale ademas como amarilla
+2024-2025_13_Viña Albali Valdepeñas_Quesos El Hidalgo Manzanares F.S.,24-25\Jornada_14\Partido_7.html,doble amarilla/roja de Alvaro López (min 31): comprobar que no sale ademas como amarilla
+2024-2025_13_ATP Iluminación Tudelano Ribera Navarra FS_C.A. Osasuna Magna,24-25\Jornada_14\Partido_8.html,doble amarilla/roja de L. Tripodi (min 30): comprobar que no sale ademas como amarilla
+2024-2025_13_ATP Iluminación Tudelano Ribera Navarra FS_C.A. Osasuna Magna,24-25\Jornada_14\Partido_8.html,doble amarilla/roja de I. Cerviño (min 38): comprobar que no sale ademas como amarilla
+2024-2025_14_Movistar Inter F.S._ATP Iluminación Tudelano Ribera Navarra FS,24-25\Jornada_15\Partido_5.html,doble amarilla/roja de Jesús Herrero (min 20): comprobar que no sale ademas como amarilla
+2024-2025_15_Servigroup Peñiscola FS_Córdoba Patrimonio De La Humanidad,24-25\Jornada_16\Partido_5.html,marcador de la cabecera 5-5 distinto de los goles de la ficha 4-5: faltan 1 gol(es) sin jugador en la ficha
+2024-2025_16_Noia F.S._Jaen Paraiso Interior F.S.,24-25\Jornada_17\Partido_2.html,doble amarilla/roja de Diego Fávero (min 22): comprobar que no sale ademas como amarilla
+2024-2025_16_Viña Albali Valdepeñas_Illes Balears Palma Futsal,24-25\Jornada_17\Partido_6.html,marcador de la cabecera 4-3 distinto de los goles de la ficha 4-2: faltan 1 gol(es) sin jugador en la ficha
+2024-2025_17_F.C. Barcelona_Viña Albali Valdepeñas,24-25\Jornada_18\Partido_2.html,'José Mario' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_18_Industrias Santa Coloma_Jimbee Cartagena,24-25\Jornada_19\Partido_1.html,doble amarilla/roja de Cortés (min 23): comprobar que no sale ademas como amarilla
+2024-2025_18_Jaen Paraiso Interior F.S._WANAPIX AD Sala 10,24-25\Jornada_19\Partido_6.html,doble amarilla/roja de Brasesco (min 39): comprobar que no sale ademas como amarilla
+2024-2025_18_Illes Balears Palma Futsal_Burela FS,24-25\Jornada_19\Partido_7.html,'Araya' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_19_Córdoba Patrimonio De La Humanidad_Noia F.S.,24-25\Jornada_20\Partido_4.html,doble amarilla/roja de Power Raggiati (min 23): comprobar que no sale ademas como amarilla
+2024-2025_20_Jaen Paraiso Interior F.S._ElPozo Murcia Costa Cálida,24-25\Jornada_21\Partido_5.html,doble amarilla/roja de Carlos Sanz (min 20): comprobar que no sale ademas como amarilla
+2024-2025_20_Industrias Santa Coloma_Córdoba Patrimonio De La Humanidad,24-25\Jornada_21\Partido_7.html,doble amarilla/roja de Echavarría (min 29): comprobar que no sale ademas como amarilla
+2024-2025_22_Movistar Inter F.S._Illes Balears Palma Futsal,24-25\Jornada_23\Partido_1.html,doble amarilla/roja de Bruno Gomes (min 40): comprobar que no sale ademas como amarilla
+2024-2025_22_Noia F.S._Burela FS,24-25\Jornada_23\Partido_7.html,'Araya' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_23_ATP Iluminación Tudelano Ribera Navarra FS_Movistar Inter F.S.,24-25\Jornada_24\Partido_2.html,doble amarilla/roja de Bebe (min 39): comprobar que no sale ademas como amarilla
+2024-2025_23_Jimbee Cartagena_Viña Albali Valdepeñas,24-25\Jornada_24\Partido_3.html,doble amarilla/roja de Waltinho (min 40): comprobar que no sale ademas como amarilla
+2024-2025_23_C.A. Osasuna Magna_Servigroup Peñiscola FS,24-25\Jornada_24\Partido_8.html,'Pol Salas' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_24_Servigroup Peñiscola FS_Illes Balears Palma Futsal,24-25\Jornada_25\Partido_2.html,doble amarilla/roja de Yeray (min 37): comprobar que no sale ademas como amarilla
+2024-2025_26_WANAPIX AD Sala 10_Illes Balears Palma Futsal,24-25\Jornada_27\Partido_4.html,doble amarilla/roja de Joao Victor (min 36): comprobar que no sale ademas como amarilla
+2024-2025_27_Industrias Santa Coloma_Movistar Inter F.S.,24-25\Jornada_28\Partido_8.html,doble amarilla/roja de Povill (min 39): comprobar que no sale ademas como amarilla
+2024-2025_28_Movistar Inter F.S._Viña Albali Valdepeñas,24-25\Jornada_29\Partido_3.html,2 titulares de Viña Albali Valdepeñas (se esperaban 4-5)
+2024-2025_28_ATP Iluminación Tudelano Ribera Navarra FS_Burela FS,24-25\Jornada_29\Partido_6.html,doble amarilla/roja de Sepe (min 40): comprobar que no sale ademas como amarilla
+2024-2025_30_F.C. Barcelona_Córdoba Patrimonio De La Humanidad,24-25\Jornada_1\Partido_3.html,2 titulares de Barça (se esperaban 4-5)
+2024-2025_30_Jimbee Cartagena_Burela FS,24-25\Jornada_1\Partido_5.html,'Motta' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_30_Jimbee Cartagena_Burela FS,24-25\Jornada_1\Partido_5.html,'Tomaz' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_30_Jimbee Cartagena_Burela FS,24-25\Jornada_1\Partido_5.html,'Mellado' tiene eventos pero no esta en las alineaciones de la ficha
+2024-2025_30_Jimbee Cartagena_Burela FS,24-25\Jornada_1\Partido_5.html,1 titulares de Jimbee Cartagena Costa Cálida (se esperaban 4-5)
+2024-2025_30_Illes Balears Palma Futsal_Quesos El Hidalgo Manzanares F.S.,24-25\Jornada_1\Partido_8.html,marcador de la cabecera 6-3 distinto de los goles de la ficha 5-3: faltan 1 gol(es) sin jugador en la ficha
+2025-2026_05_Illes Balears Palma Futsal_Servigroup Peñiscola FS,25-26\Jornada_5\Acta_Partido_2.json,incidencias: 16 en el texto del acta pero 15 interpretadas
+2025-2026_07_Jaen Paraiso Interior F.S._O Parrulo Ferrol F.S.,25-26\Jornada_7\Acta_Partido_4.json,incidencias: 11 en el texto del acta pero 9 interpretadas
+2025-2026_09_Illes Balears Palma Futsal_Noia F.S.,25-26\Jornada_9\Acta_Partido_1.json,incidencias: 9 en el texto del acta pero 8 interpretadas
+2025-2026_14_O Parrulo Ferrol F.S._Movistar Inter F.S.,25-26\Jornada_14\Acta_Partido_5.json,incidencias: 10 en el texto del acta pero 9 interpretadas
+2025-2026_19_C.A. Osasuna Magna_Jimbee Cartagena,25-26\Jornada_19\Acta_Partido_1.json,incidencias: 5 en el texto del acta pero 4 interpretadas
+2025-2026_25_Jaen Paraiso Interior F.S._Córdoba Patrimonio De La Humanidad,25-26\Jornada_25\Acta_Partido_4.json,incidencias: 7 en el texto del acta pero 6 interpretadas
+2025-2026_29_F.C. Barcelona_ElPozo Murcia Costa Cálida,25-26\Jornada_29\Acta_Partido_3.json,incidencias: 10 en el texto del acta pero 9 interpretadas

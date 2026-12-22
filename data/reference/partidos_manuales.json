@@ -1,0 +1,18 @@
+[
+  {
+    "temporada": "2022-2023",
+    "local": "Córdoba Patrimonio De La Humanidad",
+    "visitante": "Noia F.S.",
+    "jornada": 1,
+    "goles_local": 4,
+    "goles_visitante": 5
+  },
+  {
+    "temporada": "2022-2023",
+    "local": "C.D.Universidad de Málaga",
+    "visitante": "Jimbee Cartagena",
+    "jornada": 3,
+    "goles_local": 4,
+    "goles_visitante": 5
+  }
+]

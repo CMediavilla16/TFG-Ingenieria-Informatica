@@ -1,0 +1,511 @@
+var MouseX=0;
+var MouseY=0;
+var posleft=0;
+var posttop=0;
+var alto_titulo=0;
+/*************************************************** SHOWBOX NUEVO *******************************************************/
+
+function N_ShowBoxText(name,contenido,opciones) {
+  
+ 	var capa_search="";
+ 	var efecto="fade";
+	
+
+	if (opciones.posicion) {
+		
+		N_ShowTooltip(name,contenido,opciones)
+		
+	}else{
+
+
+		  tipo_modal="";
+		  $('.modal-backdrop.fade.in').remove();
+		 
+		 //titulo modal
+		 
+		 if(typeof opciones.titulo=="undefined" || opciones.titulo==""){
+		  opciones.titulo="";	
+		 }
+		 
+		  // formato del modal
+		  
+		 	if (opciones.formato){
+
+				if (opciones.formato=="lg"){
+						tipo_modal="bs-modal-lg";
+						tipo_modal_cuerpo="modal-lg";
+				}
+		 		if (opciones.formato=="sm"){
+		 			 tipo_modal="bs-modal-sm";
+		 			 tipo_modal_cuerpo="modal-sm";
+		 		}
+		 		if (opciones.formato=="full"){
+		 			 tipo_modal="modal-full";
+		 			 tipo_modal_cuerpo="modal-full";
+		 		}
+		 		
+		 	}else{
+		 		
+		 		if(opciones.ancho!="" || typeof opciones.ancho!="undefined"){
+		 			
+		 			if (opciones.ancho<=300) {
+		 				  tipo_modal="bs-modal-sm";
+		 			 		tipo_modal_cuerpo="modal-sm";
+		 			}else	if (opciones.ancho>600) {
+		 					tipo_modal="bs-modal-lg";
+							tipo_modal_cuerpo="modal-lg";
+		 			}else{
+		 					tipo_modal="";
+		 		 			tipo_modal_cuerpo="";
+		 				
+		 			}
+		 			
+		 		}else{
+		 		
+		 		 tipo_modal="";
+		 		 tipo_modal_cuerpo="";
+		 		}
+		 	}
+
+      //para quitar animacion
+			if(typeof opciones.efecto!="undefined" || opciones.efecto==false){
+		    efecto="";
+			}
+				
+		
+			// para controlar el alto de la capa
+			if(opciones.alto=="" || typeof opciones.alto=="undefined"){ 
+				alto_capa='600px';
+				alto_resize=150;
+			}else{
+				alto_capa=opciones.alto+80;
+				alto_capa2=alto_capa+80
+				alto_resize=opciones.alto;
+				alto_capa=alto_capa + "px";
+			}
+				
+			
+			
+			if($('#basic_'+name).length>0 && !opciones.cache){
+				
+				$('#basic_'+name).remove();
+				
+			}
+			
+			if($('#basic_'+name).length==0){
+		
+				// creamos dinamicamente div oculto para la capa 
+				//modal-scroll
+				capa_search= $('<div  class="modal '+efecto+' '+tipo_modal+'"  id="basic_'+name+'" rel="capa_modal" tabindex="-1" role="basic" aria-hidden="true">'+
+				                	'<div class="modal-dialog '+tipo_modal_cuerpo+'" rel="dialog_'+name+'"  >'+ 
+				                		'<div class="modal-content" rel="content_'+name+'">'+ 
+															'<div class="modal-header">'+
+															 		'<button type="button" class="close" rel="cerrar_'+name+'" data-dismiss="modal" aria-hidden="true"></button>'+
+																	'<a style="display:none" id="ayuda_general_capa" href="javascript:Nova_Ayudas(\'\',1);" class="ayuda_backblink cab_popup_ayuda_capa" title="Ayuda"><i style="color:white;text-decoration: blink;" class="fa fa-question" aria-hidden="true"></i></a>'+
+																	'<a style="display:none" id="enlace_editar_ayuda_capa" class="cab_popup_iconos_capa" href="javascript:Nova_Ayudas_Editar(1);" title="Editar Ayuda" ><i style="color:white" class="fa fa-pencil" aria-hidden="true"></i></a>'+
+		                               '<span class="modal-title"><h4 style="margin:0px;">'+opciones.titulo+'</h4></span>'+
+		                          '</div>'+
+		                          '<div class="modal-body" id="'+name+'" style="max-height:'+alto_capa+';overflow-y:auto">'+
+		                          '</div>'+
+		                        '</div>'+
+		                       '</div>'+
+		                    '</div>');
+	    	
+				$('body').append(capa_search);
+		
+			}
+			
+			
+			
+			//div oculto en modal
+			
+			if (opciones.div != undefined){
+							if(document.getElementById(opciones.div)){
+									if(document.getElementById(opciones.div).innerHTML==""){
+									 document.getElementById(opciones.div).innerHTML=$('#'+name).html();
+									}
+								 contenido=document.getElementById(opciones.div).innerHTML;
+						     document.getElementById(opciones.div).innerHTML="";
+							}
+							
+					$('#'+name).html(contenido);
+			} else{
+
+				$('#'+name).html(contenido);
+			
+			}
+			
+			//para mover la capa
+			
+			if (opciones.mover || opciones.mover==undefined) { 
+				//$('div[rel="dialog_'+name+'"]').draggable({handle:".modal-header"});
+			}
+
+
+			// evento cerrar modal
+
+			$('#basic_'+name).on('hidden.bs.modal', function () {
+			   //$('basic_'+name).modal('hide');
+			   $('.modal-backdrop.in').remove();
+			    if(opciones.funcion_cierre){
+		  			  	
+			  	eval(opciones.funcion_cierre);
+  			 }
+			   
+			    if(opciones.div){
+  					if(typeof(document.getElementById(opciones.div))=="object") document.getElementById(opciones.div).innerHTML=$('#'+name).html();
+  			 }
+		     if(!opciones.cache){
+			  			 $('#basic_'+name).empty();
+			         $('#basic_'+name).remove();
+			         $(this).remove();
+				 }
+				 
+				 
+				 
+			});
+			
+			
+			//cerrar modal desde X
+
+			$('button[rel="cerrar_'+name+'"]').on('click',function(){
+				
+				 //$('basic_'+name).modal('hide');
+				 $('.modal-backdrop.in').remove();
+				 
+				 if(opciones.funcion_cierre){
+		  			  	
+			  	eval(opciones.funcion_cierre);
+				
+  			 }
+  			 
+  			 if(opciones.div){
+  					if(typeof(document.getElementById(opciones.div))=="object") document.getElementById(opciones.div).innerHTML=$('#'+name).html();
+  			 }
+  			 
+  			 if(!opciones.cache){
+  			 	 
+	  			 $('#basic_'+name).empty();
+	         $('#basic_'+name).remove();
+				 }
+				 
+				 $('body').removeClass('modal-open');
+			});
+			
+	
+		//redimensionar modal		
+
+		if (opciones.redimensionar) { 
+					$('div[rel="content_'+name+'"]').resizable({
+					    //alsoResize: ".modal-body",
+					    minHeight:300,
+					    minWidth: 300
+					});
+					
+
+					
+					$('#basic_'+name).on('show.bs.modal', function () {
+					    $(this).find('.modal-body').css({
+					        'max-height':'90%',
+					        'overflow':'auto'
+					    });
+					});
+		}
+		
+		
+		// tipo de bloqueo al inicar la capa
+		if(opciones.bloqueo=="1"){
+			$('#basic_'+name).modal({backdrop: true, keyboard: false});
+			
+		}else if(opciones.bloqueo=="2"){
+			$('#basic_'+name).modal({backdrop: 'static', keyboard: true});
+		
+		}else if(opciones.bloqueo=="3"){
+			$('#basic_'+name).modal({backdrop: 'static', keyboard: false});
+		}else{
+	
+		$('#basic_'+name).modal({backdrop: false, keyboard: false});
+		}
+		
+		
+		//abrimos la capa
+		$('#basic_'+name).modal('show');
+					
+	}	
+	
+}
+
+function N_CloseBox (name) {
+	
+	if($('#basic_'+name).length>0){
+		$('#basic_'+name).modal('hide');
+		
+	}else if($('.tooltipster-base').length==0){
+		
+		if (document.getElementById(name)) {
+		$("#" + name).dialog();
+		$("#" + name).dialog("close");
+		}	
+		
+	}
+	
+	
+	
+	
+	
+}
+
+function CloseBox (name) {
+	N_CloseBox(name);
+}
+
+function N_ShowBoxDiv (name,name_div,opciones) {
+	opciones.div=name_div;
+	if(opciones.posicion){
+		
+		N_ShowTooltip(name,'',opciones);
+	}else{
+		
+  		N_ShowBoxText(name,'',opciones);
+	}
+}
+function N_ShowBoxUrl (name,contenido,opciones) {
+		namepage=contenido;
+
+	if(opciones.posicion){
+		
+			url=((end=namepage.indexOf("?")) == -1 ? namepage : namepage.substring(0,end));
+			params=(end == -1 ? "" : namepage.substring(end+1,namepage.length+1));
+			
+		N_ShowTooltip(name,'',opciones,url,params)
+		
+		
+	}else{
+		
+				if (N_ShowBoxText(name,'',opciones) || !opciones.cache) {
+					url=((end=namepage.indexOf("?")) == -1 ? namepage : namepage.substring(0,end));
+					params=(end == -1 ? "" : namepage.substring(end+1,namepage.length+1));
+					//functionlater="addObjectAyuda('"+name+"');"
+					if(opciones.codificacion)
+						Nova_Ajax(name, url, params, "1", 0, 0, 0, 1);
+					else
+						page(name, url, params, "1", 0, 0, 1, 1);
+				}
+	
+	}
+}
+
+/*
+function addObjectAyuda(identificador_capa){
+	
+	$('#'+identificador_capa).append("<div id='capa_oculta_ayudas_"+identificador_capa+"'></div>");
+	
+	
+	Nova_Ajax('capa_oculta_ayudas_'+identificador_capa, './NSendHtml/Generico/html/N_HtmlHeadCapa.html', '', "1", 0, 0, 0, 1);
+	
+}
+*/
+
+/*************************************************** SHOWBOX ANTIGUO *******************************************************/
+
+function ShowBoxUrl (name, namepage, obj, cache, center, width, height) {
+	
+	if(center == true)
+	   N_ShowBoxUrl(name,namepage,{"ancho" : width, "alto" : height,"cache" : cache, "tipo" : 1});
+	else{
+		
+		if(obj==window){
+			N_ShowBoxUrl(name,namepage,{"ancho" : width, "alto" : height,"cache" : cache ,"tipo" : 1});
+		}else{
+		 	N_ShowBoxUrl(name,namepage,{"ancho" : width, "alto" : height,"cache" : cache, "posicion" : obj, "tipo" : 1});
+		}
+		
+	}
+}
+
+function ShowBoxDiv (name, name_div, obj, cache, center, width, height) {
+
+	if(center == true)
+   	 N_ShowBoxDiv(name,name_div,{"ancho" : width, "alto" : height,"cache" : cache, "tipo" : 1});
+  else{
+  	if(obj==window){
+  	 	N_ShowBoxDiv(name,name_div,{"ancho" : width, "alto" : height,"cache" : cache, "tipo" : 1});
+  	}else{
+  		 N_ShowBoxDiv(name,name_div,{"ancho" : width, "alto" : height,"cache" : cache,"posicion" : obj, "tipo" : 1});
+  	}
+  }
+}
+
+function ShowBoxText (name, text, obj, cache, center, width, height) {
+	if(center == true)
+		 N_ShowBoxText(name,text,{"ancho" : width, "alto" : height,"cache" : cache, "tipo" : 1});
+	else{
+		if(obj==window){
+		 	N_ShowBoxText(name,text,{"ancho" : width, "alto" : height,"cache" : cache, "tipo" : 1});
+		}else{
+			N_ShowBoxText(name,text,{"ancho" : width, "alto" : height,"cache" : cache, "posicion" : obj, "tipo" : 1});
+		}
+	}
+}
+
+
+
+
+function N_ShowBoxDivLupa (name,name_div,opciones) {
+	opciones.div=name_div;
+  N_ShowBoxLupa(name,'',opciones);
+}
+
+function N_ShowBoxLupa(name,contenido,opciones){
+
+  var boxnew=false;
+	var new_name="#" + name;
+	var capa_search="";
+
+
+	
+	
+					if (document.getElementById(name) && !opciones.cache  ) {
+						//$(new_name).detach(); 
+						if (!opciones.div){
+								$(new_name).empty();
+								$(new_name).remove();
+								//$(new_name).dialog("destroy");
+						}
+					}
+					
+					if (!document.getElementById(name)) {
+						var divblock=document.createElement("div");
+						divblock.setAttribute("id", name);
+						document.body.appendChild(divblock);
+						boxnew=true;
+					}
+					if (opciones.div != undefined){
+							if(document.getElementById(opciones.div)){
+									if(document.getElementById(opciones.div).innerHTML==""){
+									 document.getElementById(opciones.div).innerHTML=$(new_name).html();
+									}
+								 contenido=document.getElementById(opciones.div).innerHTML;
+						     document.getElementById(opciones.div).innerHTML="";
+							}
+					} 
+					
+					var aux=document.getElementById(name).innerHTML;
+					document.getElementById(name).innerHTML="";
+					
+						if (opciones.titulo){
+							$(new_name).dialog({title:opciones.titulo});
+							alto_titulo=$('.ui-dialog-title')[0].clientHeight;
+						
+				    }else{
+				    	$(new_name).dialog({title:""});
+				   
+				  	}
+				  	
+				  	if(window.jQuery.fn.jquery!="1.7.2"){
+				  	
+				  	  	$('.ui-dialog-titlebar-close')[0].className="ui-button ui-corner-all ui-widget ui-button-icon-only ui-dialog-titlebar-close";
+				  	$('.ui-button.ui-corner-all.ui-widget.ui-button-icon-only.ui-dialog-titlebar-close').html('<span class="ui-button-icon ui-icon ui-icon-closethick"></span><span class="ui-button-icon-space"> </span>Close');
+				
+				  	}
+				  	
+				  	
+					if (boxnew || !opciones.cache) {
+						  
+				    $(new_name).dialog({ autoOpen: false });
+				  
+				   	if (opciones.ancho != undefined && opciones.ancho > 0) { $(new_name).dialog( "option", "width", opciones.ancho+25); }
+						if (opciones.alto != undefined && opciones.alto > 0) { $(new_name).dialog( "option", "height", opciones.alto+55+alto_titulo);	}
+						if (opciones.modal) $(new_name).dialog( "option", "modal", true );
+						if (opciones.mover || opciones.mover==undefined) { 
+								$(new_name).dialog( "option", "draggable", true );
+						}else{
+							  $(new_name).dialog( "option", "draggable", false );
+						}
+						if (opciones.redimensionar || opciones.redimensionar==undefined ) { 
+								$(new_name).dialog( "option", "resizable", true );
+						}else{
+							 $(new_name).dialog( "option", "resizable", false );
+						}
+					}
+					
+					if (opciones.posicion) {
+						
+							  var width = 0;
+				  			var height = 0;
+				
+				  			
+				  			if (opciones.ancho)   width = opciones.ancho;
+				        if (opciones.alto)   height = opciones.alto;	 
+							
+						
+							$(new_name).dialog( "option", "draggable", false );
+							$(new_name).dialog( "option", "resizable", false );
+							$(new_name).dialog('widget').position({ my: "left top", at: "right top", of: opciones.posicion, collision:"fit" } );
+							//$(new_name).dialog( "option", "position", { my: "right top", at: "right top", of: opciones.posicion , collision: "fit" } );
+							
+							//$(new_name).dialog( "option", "position",[parseInt(posleft),parseInt(posttop)]);
+							
+						}else{
+							
+							$(new_name).dialog( "option", "position", { my: "center", at: "center", of: window } );
+							//	$(new_name).dialog('option', 'position', 'center');			
+							
+						}
+						
+					 	$(new_name).dialog('open');
+						
+					document.getElementById(name).innerHTML=aux;
+					
+					if(window.jQuery.fn.jquery!="1.7.2"){
+					
+							if(opciones.tooltip==1)	$($('div[aria-describedby="'+name+'"] > div')[0]).remove();
+							if(opciones.tooltip==2)	$($('div[aria-describedby="'+name+'"] > div > a')[0]).remove();
+					}else{
+						
+							if(opciones.tooltip==1)	$($('div[aria-labelledby="ui-dialog-title-'+name+'"] > div')[0]).remove();
+							if(opciones.tooltip==2)	$($('div[aria-labelledby="ui-dialog-title-'+name+'"] > div > a')[0]).remove();
+					
+					}
+	
+					
+					if (boxnew || !opciones.cache)document.getElementById(name).innerHTML=contenido; 
+						
+				  if(!opciones.cache){
+				  		$(new_name).dialog({close: function(ev, ui) { 
+				  			  
+				  			  if(opciones.funcion_cierre){
+				  			  	
+				  			  	eval(opciones.funcion_cierre);
+				  			  }
+				  			  if(opciones.div){
+				  					if(typeof(document.getElementById(opciones.div))=="object") document.getElementById(opciones.div).innerHTML=$(new_name).html();
+				  				}
+				  				$(this).empty();
+				          $(this).dialog('destroy');
+				  		 }}); 
+				  		 
+				  }else{
+				  	 if(opciones.funcion_cierre){
+				  	 		
+				  	 		$(new_name).dialog({close: function(ev, ui) { 
+				  			  	eval(opciones.funcion_cierre);
+				  		  }}); 
+				  	 	
+				  	 }else{	 	
+				  	 	
+				  	 		 if(opciones.div){
+				  					
+				  					if(typeof(document.getElementById(opciones.div))=="object") document.getElementById(opciones.div).innerHTML=contenido;
+				  				}
+				  	 }
+				  	 
+				  	 
+				  		
+				  }
+				
+		return boxnew;
+	
+	
+	
+}
