@@ -13,8 +13,15 @@ ROOT_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 CARPETA_TEMPORADA = os.path.join(ROOT_DIR, "data", "raw", "24-25")
 GUARDAR_HTML = True   # Guarda tambien el HTML crudo de cada acta (util para afinar el parser despues)
 
+#22-23:  https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=11415&CodGrupo=44015&CodTemporada=18&cod_agrupacion=&CodJornada=1&Sch_Codigo_Delegacion=&Sch_Tipo_Juego=
+#23-24: https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=900164109&CodGrupo=900164110&CodTemporada=19&cod_agrupacion=&CodJornada=1&Sch_Codigo_Delegacion=&Sch_Tipo_Juego=
+#24-25:  "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=901769752&CodGrupo=901769753&CodTemporada=20&cod_agrupacion=&CodJornada=1&Sch_Codigo_Delegacion=&Sch_Tipo_Juego="
+#25-26: "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=23289361&CodGrupo=23289362&CodTemporada=21&cod_agrupacion=&CodJornada=1&Sch_Codigo_Delegacion=&Sch_Tipo_Juego="
+
+
 URL_INICIAL = (
-   "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=901769752&CodGrupo=901769753&CodTemporada=20&cod_agrupacion=&CodJornada=1&Sch_Codigo_Delegacion=&Sch_Tipo_Juego="
+    "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=901769752&CodGrupo=901769753&CodTemporada=20&cod_agrupacion=&CodJornada=1&Sch_Codigo_Delegacion=&Sch_Tipo_Juego="
+
    )
 
 # JavaScript que se ejecuta dentro de la pagina del acta y devuelve un objeto con todo su contenido
@@ -216,8 +223,7 @@ def descargar_actas_rfef():
         page.goto(URL_INICIAL, wait_until="domcontentloaded", timeout=60000)
         time.sleep(3)
 
-        equipos_esperados = None     # se calcula en la jornada 1 (2 equipos por partido)
-        jornadas_esperadas = None    # ida y vuelta: 2 * (equipos - 1)
+        jornadas_esperadas = 30    
 
         while True:
             texto_jornada = leer_texto_jornada(page)
@@ -236,13 +242,6 @@ def descargar_actas_rfef():
             if total_actas == 0:
                 print("No se encontraron actas en esta jornada. ¡Proceso finalizado!")
                 break
-
-            # Calculo de la ultima jornada a partir de los cruces de la jornada 1
-            if equipos_esperados is None:
-                equipos_esperados = total_actas * 2
-                jornadas_esperadas = 2 * (equipos_esperados - 1)
-                print(f"📐 {total_actas} partidos/jornada -> {equipos_esperados} equipos -> "
-                      f"{jornadas_esperadas} jornadas esperadas (ida y vuelta).")
 
             print(f"Se encontraron {total_actas} actas en la página.")
 

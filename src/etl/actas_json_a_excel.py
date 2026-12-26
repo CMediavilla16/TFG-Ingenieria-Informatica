@@ -27,8 +27,8 @@ DECISIONES DE DISENO (vienen de lo observado en las actas reales)
 * El marcador que muestra la web esta ofuscado: junto a los digitos reales hay
   digitos falsos ocultos. NO se lee. El resultado se calcula CONTANDO los goles
   de cada equipo.
-* Todos los goles son 'gol' (penalti o no, da igual). Solo se distingue el gol en propia puerta,
-  que solo esta en el HTML (atributo title del icono). Un gol en propia puerta cuenta para el equipo CONTRARIO al del
+* Los goles se dividen en 'gol' (normal), 'gol_penalti' y 'gol_propia_puerta'. El tipo solo esta en el
+  HTML (atributo title del icono). Un gol en propia puerta cuenta para el equipo CONTRARIO al del
   jugador que lo marca.
 * Las tarjetas se leen de las incidencias (amonestaciones y expulsiones con su
   motivo), no de la lista "Tarjetas". Una doble amarilla aparece como dos
@@ -102,7 +102,7 @@ ETIQUETAS_ARBITRO = [
     ("cronometrador", re.compile(r"^Cronometrador\b\s*(.*)$", re.I)),
     ("tecnico_video", re.compile(r"^T[e\u00e9]cnico\s+Soporte\s+V[i\u00ed]deo\b\s*(.*)$", re.I)),
 ]
-TIPOS_EVENTO_GOL = {"normal": "gol", "penalti": "gol", "propia_puerta": "gol_propia_puerta", "desconocido": "gol"}
+TIPOS_EVENTO_GOL = {"normal": "gol", "penalti": "gol_penalti", "propia_puerta": "gol_propia_puerta", "desconocido": "gol"}
 
 # ----------------------------------------------------------------------------
 # Lectura del HTML: tipo de cada gol
@@ -287,7 +287,7 @@ def parsear_acta(ruta_json, ruta_html):
             continue
         pares = []
         for r in t.get("filas") or []:
-            m = RE_MIN.match(limpia(r[-1])) if r else None
+            m = next((x for x in (RE_MIN.match(limpia(c)) for c in reversed(r or [])) if x), None)
             if not m:
                 pares = None
                 break
@@ -304,6 +304,9 @@ def parsear_acta(ruta_json, ruta_html):
             avisos.append("sin HTML: no se distinguen los goles en propia puerta")
     else:
         gh = goles_desde_html(ruta_html)
+        if gh and not goles_j:  # el JSON no trae goles pero el HTML si: se usan los del HTML
+            goles_j = [(m, n) for m, n, _ in gh]
+            avisos.append(f"el JSON no trae goles: se usan los del HTML ({len(gh)})")
         claves_h = [(m, K(n)) for m, n, _ in gh]
         claves_j = [(m, K(n)) for m, n in goles_j]
         if claves_h == claves_j:
@@ -873,19 +876,21 @@ def construir_esquema(df_p, df_al, df_e, eid):
         al["titular"] = (al["rol"] == "titular").astype(int)
         jt = (al.groupby(["temporada", "jugador_id", "equipo_id"], dropna=False)
               .agg(partidos_convocado=("partido_id", "nunique"), titularidades=("titular", "sum"),
-                   goles=("goles", "sum"), autogoles=("goles_propia_puerta", "sum"),
+                   goles=("goles", "sum"), goles_penalti=("goles_penalti", "sum"),
+                   autogoles=("goles_propia_puerta", "sum"),
                    amarillas=("amarillas", "sum"), rojas=("rojas", "sum"))
               .reset_index().sort_values(["temporada", "equipo_id", "jugador_id"]).reset_index(drop=True))
         B["1_jugador_temporada"] = jt
 
         ficha = (al.groupby("jugador_id")
-                 .agg(jugador=("jugador", "first"), posicion=("posicion", _moda), goles_total=("goles", "sum"))
+                 .agg(jugador=("jugador", "first"), posicion=("posicion", _moda), goles_total=("goles", "sum"),
+                      goles_penalti_total=("goles_penalti", "sum"), autogoles_total=("goles_propia_puerta", "sum"))
                  .reset_index().sort_values("jugador").reset_index(drop=True))
         B["1_jugadores"] = ficha
 
         al["dorsal"] = pd.to_numeric(al["dorsal"], errors="coerce").astype("Int64")
         B["1_jugador_partido"] = al[["partido_id", "equipo_id", "jugador_id", "dorsal", "rol", "goles",
-                                     "goles_propia_puerta", "amarillas", "rojas"]].rename(
+                                     "goles_penalti", "goles_propia_puerta", "amarillas", "rojas"]].rename(
             columns={"goles_propia_puerta": "autogoles"})
     else:
         for k in ("1_jugador_temporada", "1_jugadores", "1_jugador_partido"):
@@ -999,13 +1004,16 @@ def construir(resultados, carpeta, jornadas_json, ruta_alias, ruta_alias_j):
     # --- una fila por jugador y partido (con sus goles y tarjetas)
     df_al = pd.DataFrame()
     if not df_a.empty:
-        c_gol, c_pp, c_am, c_ro = (Counter() for _ in range(4))
+        c_gol, c_pen, c_pp, c_am, c_ro = (Counter() for _ in range(5))
         if not df_e.empty:
             for e in df_e[df_e["rol"] == "jugador"].to_dict("records"):
                 key = (e["partido_id"], e["persona_id"])
                 t = e["tipo_evento"]
                 if t == "gol":
                     c_gol[key] += 1
+                elif t == "gol_penalti":
+                    c_gol[key] += 1
+                    c_pen[key] += 1
                 elif t == "gol_propia_puerta":
                     c_pp[key] += 1
                 elif t == "amonestacion":
@@ -1019,7 +1027,7 @@ def construir(resultados, carpeta, jornadas_json, ruta_alias, ruta_alias_j):
                 "partido_id": a["partido_id"], "temporada": a["temporada"], "jornada": a["jornada"],
                 "equipo_id": a["equipo_id"], "jugador_id": a["jugador_id"], "jugador": a["jugador"],
                 "dorsal": a["dorsal"], "posicion": a.get("posicion", ""), "rol": a["rol"],
-                "goles": c_gol[key], "goles_propia_puerta": c_pp[key],
+                "goles": c_gol[key], "goles_penalti": c_pen[key], "goles_propia_puerta": c_pp[key],
                 "amarillas": c_am[key], "rojas": c_ro[key],
             })
         df_al = pd.DataFrame(filas)
@@ -1097,7 +1105,7 @@ LEEME = [
     "Solo guarda lo que sale de las actas y NO se puede sacar de otras tablas (medias, ratios, variaciones... se calculan aparte).",
     "",
     "1_ JUGADORES",
-    "  1_jugadores: una fila por jugador (nombre, posicion si se conoce y goles_total).",
+    "  1_jugadores: una fila por jugador (nombre, posicion si se conoce, goles_total, goles_penalti_total y autogoles_total).",
     "  1_jugador_temporada: por temporada y equipo: partidos_convocado, titularidades, goles, autogoles, amarillas, rojas.",
     "  1_jugador_partido: una fila por jugador y partido (rol, dorsal, goles, autogoles, amarillas, rojas). Tabla base.",
     "2_ EQUIPOS",
@@ -1115,9 +1123,10 @@ LEEME = [
     "  partido_id = temporada_jornada_idLocal_idVisitante. equipo_id sale de alias_equipos.csv.",
     "  jugador_id sale de alias_jugadores.csv: por defecto es el nombre normalizado (en 2024-25 'NOMBRE#id' de la web);",
     "  para unir dos nombres del mismo jugador, escribe en la columna jugador_id de la fila nueva el id de la antigua.",
-    "  Todos los goles son 'gol' (da igual que sean de penalti, falta, etc.). Solo se distingue el autogol",
-    "  (gol_propia_puerta): en 4_eventos su equipo_id es el del jugador que lo marca y el gol cuenta para el RIVAL.",
-    "  goles = goles marcados por el jugador (sin autogoles). Las tarjetas son de JUGADORES (las del cuerpo tecnico no se guardan).",
+    "  Los goles se dividen en 'gol' (normal), 'gol_penalti' y 'gol_propia_puerta' (autogol): en 4_eventos el autogol lleva el",
+    "  equipo_id del jugador que lo marca y el gol cuenta para el RIVAL.",
+    "  goles = TOTAL de goles marcados por el jugador (normales + penaltis, sin autogoles); goles_penalti = cuantos de esos fueron",
+    "  de penalti; autogoles = en propia puerta (columna aparte, no suma en goles). Las tarjetas son de JUGADORES (las del cuerpo tecnico no se guardan).",
     "  rol: titular / suplente (banquillo) / convocado / no_listado (solo fichas 2024-25).",
     "  fuente = MANUAL: partido sin acta cuyo resultado se apunto a mano (partidos_manuales.json): sin eventos ni alineaciones.",
     "",
